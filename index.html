@@ -1,0 +1,4514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Day to Day Gifts — Hand-Wrapped Luxury Gifts &amp; Surprises</title>
+  <meta name="description"
+    content="Thoughtful, hand-wrapped luxury gifts for birthdays, anniversaries, couples and kids in India. Personalise your gift and order effortlessly on WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Day to Day Gifts — Gifts That Say What Words Can’t">
+  <meta property="og:description"
+    content="Hand-wrapped gifts, handwritten notes &amp; surprise delivery across India. Customise your hamper and order on WhatsApp.">
+  <meta property="og:image" content="web/kitkat-rose-bouquet.jpg">
+  <meta name="theme-color" content="#FBF7F2">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232E2230' stroke='%23B8935A' stroke-width='2.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='28' fill='%23E3CBA0'%3ED%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Dancing+Script:wght@500;600&family=Jost:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #FBF7F2;
+      --ivory-deep: #F5EFE7;
+      --blush: #F3DCD8;
+      --champ: #EADBC8;
+      --gold: #B8935A;
+      --gold-light: #E3CBA0;
+      --gold-dark: #8A6836;
+      --plum: #2E2230;
+      --plum-soft: #433346;
+      --mute: #3E313B;
+      --sage: #C7D3C5;
+      --line: rgba(184, 147, 90, .28);
+      --shadow-sm: 0 6px 20px -8px rgba(46, 34, 48, .10);
+      --shadow-md: 0 18px 42px -18px rgba(46, 34, 48, .18);
+      --shadow-lg: 0 28px 64px -20px rgba(46, 34, 48, .28);
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      color-scheme: light;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    [hidden] {
+      display: none !important
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 78px;
+      overflow-x: hidden
+    }
+
+    body {
+      font-family: 'Jost', system-ui, -apple-system, sans-serif;
+      font-weight: 300;
+      background: var(--ivory);
+      color: var(--plum);
+      line-height: 1.65;
+      letter-spacing: .01em;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Subtle luxury paper grain */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: .03;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      line-height: 1.12;
+      color: var(--plum)
+    }
+
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+      background: none
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      display: block;
+      max-width: 100%
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px
+    }
+
+    /* Branded Wax Seal Loader */
+    .loader {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: var(--ivory);
+      display: grid;
+      place-items: center;
+      transition: opacity .6s var(--ease), visibility .6s;
+    }
+
+    .loader.done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none
+    }
+
+    .seal-wrap {
+      text-align: center
+    }
+
+    .wax-seal {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, var(--gold-light), var(--gold) 65%, var(--gold-dark));
+      display: grid;
+      place-items: center;
+      box-shadow: 0 12px 28px -8px rgba(140, 104, 54, .45), inset 0 2px 6px rgba(255, 255, 255, .5);
+      animation: sealPulse 1.1s var(--ease) infinite alternate;
+    }
+
+    .wax-seal span {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 2rem;
+      color: var(--ivory)
+    }
+
+    .seal-wrap p {
+      font-size: .75rem;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--gold-dark)
+    }
+
+    @keyframes sealPulse {
+      from {
+        transform: scale(.95)
+      }
+
+      to {
+        transform: scale(1.04)
+      }
+    }
+
+    /* Scroll Progress Line */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      width: 0%;
+      z-index: 120;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold-light), var(--gold));
+      transition: width .08s linear;
+    }
+
+    /* Festival Countdown Banner */
+    .countdown-bar {
+      background: var(--plum);
+      color: var(--ivory);
+      text-align: center;
+      padding: 9px 16px;
+      font-size: .82rem;
+      letter-spacing: .06em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(227, 203, 160, .25);
+    }
+
+    .countdown-bar strong {
+      color: var(--gold-light);
+      font-weight: 500
+    }
+
+    .countdown-pills {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center
+    }
+
+    .countdown-pills span {
+      background: rgba(255, 255, 255, .08);
+      border: 1px solid rgba(227, 203, 160, .3);
+      padding: 2px 8px;
+      font-size: .76rem;
+      letter-spacing: .08em;
+      color: var(--gold-light);
+    }
+
+    /* Sticky Minimal Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: rgba(251, 247, 242, .92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0
+    }
+
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      border: 1px solid var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.25rem;
+      color: var(--gold-dark);
+      background: linear-gradient(145deg, #fff, var(--blush));
+    }
+
+    .logo-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.22rem;
+      font-weight: 600;
+      letter-spacing: .02em;
+      white-space: nowrap
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: .86rem;
+      letter-spacing: .09em;
+      text-transform: uppercase
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+      color: var(--plum);
+      transition: color .2s
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: center;
+      transition: transform .25s var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-dark)
+    }
+
+    .nav-links a:hover::after {
+      transform: scaleX(1)
+    }
+
+    .bag-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .65);
+      font-size: .84rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      transition: border-color .2s, background .2s;
+      flex-shrink: 0;
+    }
+
+    .bag-btn:hover {
+      border-color: var(--gold);
+      background: #fff
+    }
+
+    .bag-count {
+      min-width: 20px;
+      height: 20px;
+      padding: 0 5px;
+      border-radius: 50%;
+      background: var(--plum);
+      color: var(--ivory);
+      font-size: .72rem;
+      display: inline-grid;
+      place-items: center;
+      font-weight: 500;
+    }
+
+    /* Shared Layout & Typography */
+    .wrap {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px
+    }
+
+    section {
+      padding: 76px 0
+    }
+
+    .eyebrow {
+      display: block;
+      text-align: center;
+      font-size: .74rem;
+      letter-spacing: .26em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-size: clamp(2.1rem, 5.5vw, 3.2rem);
+      text-align: center;
+      margin-bottom: 10px
+    }
+
+    .sub {
+      text-align: center;
+      color: var(--mute);
+      max-width: 540px;
+      margin: 0 auto 36px;
+      font-size: .96rem
+    }
+
+    .gold-shimmer {
+      background: linear-gradient(120deg, var(--plum) 20%, var(--gold-dark) 48%, var(--plum) 76%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmer 7s linear infinite;
+    }
+
+    @keyframes shimmer {
+      to {
+        background-position: 220% center
+      }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 28px;
+      border: 1px solid var(--gold);
+      color: var(--plum);
+      font-size: .82rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      transition: transform .25s var(--ease), background .25s, color .25s, box-shadow .25s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #C9A46C, #B8935A 55%, #9E7A42);
+      border-color: var(--gold-dark);
+      color: #fff;
+      box-shadow: 0 10px 24px -10px rgba(140, 104, 54, .55);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border-color: var(--line)
+    }
+
+    .btn-sm {
+      padding: 9px 18px;
+      font-size: .76rem
+    }
+
+    @media (hover:hover) {
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 28px -10px rgba(140, 104, 54, .65)
+      }
+
+      .btn-outline:hover {
+        border-color: var(--gold);
+        background: rgba(255, 255, 255, .7)
+      }
+    }
+
+    /* Reveal on Scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s var(--ease), transform .7s var(--ease)
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: none
+    }
+
+    /* 1. Hero Section & Interactive Gift Box */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 56px 20px 76px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(243, 220, 216, .85), transparent 65%),
+        radial-gradient(circle at 85% 25%, rgba(234, 219, 200, .55), transparent 45%),
+        var(--ivory);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      margin: 0 auto
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 8.5vw, 5.1rem);
+      margin: 10px 0 14px;
+      letter-spacing: -.01em
+    }
+
+    .hero-lead {
+      color: var(--mute);
+      max-width: 460px;
+      margin: 0 auto 38px;
+      font-size: 1rem
+    }
+
+    .hero-stage {
+      position: relative;
+      min-height: 230px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center
+    }
+
+    .gbox-wrap {
+      position: relative;
+      width: 210px;
+      height: 185px;
+      margin: 0 auto;
+      user-select: none;
+      touch-action: none
+    }
+
+    .gbox-rays {
+      position: absolute;
+      inset: -40px;
+      border-radius: 50%;
+      pointer-events: none;
+      background: conic-gradient(from 0deg, transparent 0 15deg, rgba(227, 203, 160, .38) 15deg 30deg, transparent 30deg 60deg, rgba(227, 203, 160, .3) 60deg 75deg, transparent 75deg 120deg, rgba(227, 203, 160, .38) 120deg 135deg, transparent 135deg 180deg, rgba(227, 203, 160, .3) 180deg 195deg, transparent 195deg 240deg, rgba(227, 203, 160, .38) 240deg 255deg, transparent 255deg 300deg, rgba(227, 203, 160, .3) 300deg 315deg, transparent 315deg);
+      opacity: 0;
+      transform: scale(.4) rotate(0deg);
+      transition: opacity .7s var(--ease), transform 1.4s var(--ease);
+    }
+
+    .gbox-wrap.open .gbox-rays {
+      opacity: 1;
+      transform: scale(1.15) rotate(25deg)
+    }
+
+    .gbox-particles {
+      position: absolute;
+      inset: -30px;
+      pointer-events: none;
+      overflow: visible
+    }
+
+    .gbox-p {
+      position: absolute;
+      left: 50%;
+      top: 45%;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold-light);
+      opacity: 0;
+    }
+
+    .gbox-wrap.open .gbox-p {
+      animation: burst 1s var(--ease) forwards
+    }
+
+    @keyframes burst {
+      0% {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(.4)
+      }
+
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.2)
+      }
+    }
+
+    .gbox {
+      position: relative;
+      width: 176px;
+      height: 150px;
+      margin: 20px auto 0;
+      cursor: grab;
+    }
+
+    .gbox:active {
+      cursor: grabbing
+    }
+
+    .gbox-body {
+      position: absolute;
+      bottom: 0;
+      left: 10px;
+      right: 10px;
+      height: 102px;
+      background: linear-gradient(160deg, #F5D4D0, #E6B7B3 65%, #DAA39F);
+      border: 1px solid rgba(184, 147, 90, .4);
+      box-shadow: 0 24px 40px -16px rgba(46, 34, 48, .35), inset 0 8px 16px -8px rgba(46, 34, 48, .18);
+    }
+
+    .gbox-body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 22px;
+      margin-left: -11px;
+      background: linear-gradient(90deg, #B8935A, #EBD6AE 50%, #B8935A);
+    }
+
+    .gbox-lid {
+      position: absolute;
+      bottom: 94px;
+      left: 0;
+      right: 0;
+      height: 34px;
+      z-index: 3;
+      background: linear-gradient(165deg, #FBE5E2, #EEC4C0);
+      border: 1px solid rgba(184, 147, 90, .45);
+      box-shadow: 0 8px 18px -10px rgba(46, 34, 48, .3);
+      transform-origin: left bottom;
+      transition: transform .85s cubic-bezier(.22, 1.28, .36, 1), opacity .5s;
+    }
+
+    .gbox-lid::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 22px;
+      margin-left: -11px;
+      background: linear-gradient(90deg, #B8935A, #EBD6AE 50%, #B8935A);
+    }
+
+    .gbox-bow {
+      position: absolute;
+      left: 50%;
+      top: -22px;
+      width: 64px;
+      height: 26px;
+      margin-left: -32px;
+      transition: transform .45s var(--ease), opacity .35s;
+    }
+
+    .gbox-bow::before,
+    .gbox-bow::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      width: 28px;
+      height: 22px;
+      border: 4px solid var(--gold);
+      border-radius: 50% 50% 0 50%;
+      background: rgba(227, 203, 160, .35);
+    }
+
+    .gbox-bow::before {
+      left: 2px;
+      transform: rotate(-14deg)
+    }
+
+    .gbox-bow::after {
+      right: 2px;
+      border-radius: 50% 50% 50% 0;
+      transform: rotate(14deg)
+    }
+
+    .gbox-wrap.untying .gbox-bow {
+      transform: scale(1.18) translateY(-6px);
+      opacity: .4
+    }
+
+    .gbox-wrap.open .gbox-lid {
+      transform: translate(38px, -58px) rotate(22deg);
+      opacity: .92
+    }
+
+    .gbox-wrap.open .gbox-bow {
+      opacity: 0;
+      transform: translateY(-24px) scale(.6)
+    }
+
+    .hero-reveal-card {
+      margin-top: 22px;
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 16px 20px;
+      max-width: 380px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-align: left;
+      box-shadow: var(--shadow-md);
+      animation: riseIn .55s var(--ease);
+    }
+
+    @keyframes riseIn {
+      from {
+        opacity: 0;
+        transform: translateY(14px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .hero-reveal-thumb {
+      width: 64px;
+      height: 76px;
+      flex-shrink: 0;
+      border-radius: 999px 999px 4px 4px;
+      overflow: hidden;
+      border: 1px solid var(--gold-light);
+      background: var(--blush);
+    }
+
+    .hero-reveal-info {
+      flex: 1;
+      min-width: 0
+    }
+
+    .hero-reveal-info small {
+      font-size: .7rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-dark)
+    }
+
+    .hero-reveal-info h3 {
+      font-size: 1.2rem;
+      margin: 2px 0
+    }
+
+    .hero-reveal-info .price {
+      font-size: .95rem;
+      color: var(--gold-dark);
+      font-weight: 500
+    }
+
+    .hero-actions {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .hero-hint {
+      margin-top: 16px;
+      font-size: .86rem;
+      color: var(--mute);
+      font-style: italic
+    }
+
+    /* 2. Trust Strip */
+    .trust-strip {
+      background: var(--ivory-deep);
+      border-bottom: 1px solid var(--line);
+      padding: 20px 16px;
+    }
+
+    .trust-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      text-align: center;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-size: .84rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--plum);
+    }
+
+    .trust-item svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--gold-dark);
+      fill: none;
+      stroke-width: 1.4;
+      flex-shrink: 0
+    }
+
+    /* 3. Collection Section */
+    .collection-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .filter-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 20px
+    }
+
+    .filter-tab {
+      position: relative;
+      padding: 6px 2px;
+      font-size: .86rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--mute);
+      transition: color .2s;
+    }
+
+    .filter-tab::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1.5px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform .25s var(--ease);
+    }
+
+    .filter-tab[aria-pressed="true"] {
+      color: var(--plum);
+      font-weight: 500
+    }
+
+    .filter-tab[aria-pressed="true"]::after {
+      transform: scaleX(1)
+    }
+
+    .sort-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: .84rem;
+      color: var(--mute)
+    }
+
+    .sort-wrap select {
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 7px 12px;
+      font-size: .84rem;
+      color: var(--plum);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 38px 24px;
+    }
+
+    .product-card {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      transition: opacity .35s var(--ease), transform .35s var(--ease);
+    }
+
+    .product-card.filtering {
+      opacity: 0;
+      transform: translateY(10px)
+    }
+
+    .arch-frame {
+      position: relative;
+      aspect-ratio: 4/5;
+      border-radius: 999px 999px 8px 8px;
+      background: linear-gradient(165deg, var(--card-bg, #F3DCD8), #FFFDF9 115%);
+      border: 1px solid var(--gold-light);
+      outline: 1px solid rgba(184, 147, 90, .35);
+      outline-offset: 6px;
+      margin: 6px;
+      overflow: hidden;
+    }
+
+    .gallery-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      scroll-behavior: smooth;
+    }
+
+    .gallery-track::-webkit-scrollbar {
+      display: none
+    }
+
+    .gallery-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      scroll-snap-align: start;
+      position: relative;
+      display: grid;
+      place-items: center
+    }
+
+    .gallery-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .6s var(--ease)
+    }
+
+    @media (hover:hover) {
+      .product-card:hover .gallery-slide img {
+        transform: scale(1.04)
+      }
+    }
+
+    .arch-frame.has-swap .swap-second {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transition: opacity .4s var(--ease);
+      pointer-events: none;
+      z-index: 2
+    }
+
+    @media (hover:hover) {
+      .arch-frame.has-swap:hover .swap-second {
+        opacity: 1
+      }
+    }
+
+    .arch-frame.has-swap.swapped .swap-second {
+      opacity: 1
+    }
+
+    .img-fallback {
+      width: 100%;
+      height: 100%;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+      background: radial-gradient(circle at 35% 30%, #fff, var(--card-bg, #F3DCD8) 78%);
+    }
+
+    .img-fallback svg {
+      width: 54px;
+      height: 54px;
+      stroke: var(--gold-dark);
+      fill: none;
+      stroke-width: 1.2;
+      opacity: .85
+    }
+
+    .slide-dots {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 5px;
+      z-index: 3;
+      background: rgba(251, 247, 242, .75);
+      padding: 3px 7px;
+      border-radius: 10px;
+    }
+
+    .slide-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: rgba(46, 34, 48, .25);
+      padding: 0
+    }
+
+    .slide-dot.active {
+      background: var(--gold-dark)
+    }
+
+    .wish-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      z-index: 4;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(251, 247, 242, .9);
+      border: 1px solid var(--line);
+      display: grid;
+      place-items: center;
+      transition: transform .2s, background .2s;
+    }
+
+    .wish-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--plum);
+      fill: none;
+      stroke-width: 1.6
+    }
+
+    .wish-btn.saved svg {
+      fill: var(--gold);
+      stroke: var(--gold-dark)
+    }
+
+    .wish-btn:hover {
+      transform: scale(1.08);
+      background: #fff
+    }
+
+    .qv-trigger {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      z-index: 4;
+      background: rgba(251, 247, 242, .92);
+      border: 1px solid var(--line);
+      padding: 5px 11px;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--plum);
+    }
+
+    .card-body {
+      padding: 18px 6px 0;
+      display: flex;
+      flex-direction: column;
+      flex: 1
+    }
+
+    .card-body h3 {
+      font-size: 1.42rem;
+      margin-bottom: 4px
+    }
+
+    .card-body p {
+      font-size: .9rem;
+      color: var(--mute);
+      flex: 1;
+      margin-bottom: 10px
+    }
+
+    .card-price {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      color: var(--gold-dark);
+      margin-bottom: 12px
+    }
+
+    .card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .card-add {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid var(--plum);
+      font-size: .78rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 500;
+      transition: background .25s, color .25s;
+    }
+
+    .card-add:hover,
+    .card-add.added {
+      background: var(--plum);
+      color: var(--ivory)
+    }
+
+    .card-wa {
+      width: 100%;
+      padding: 10px 8px;
+      border: 1px solid var(--gold-dark);
+      background: linear-gradient(135deg, #C9A46C, #B8935A 55%, #9E7A42);
+      color: #fff;
+      font-size: .74rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform .2s var(--ease), box-shadow .2s var(--ease);
+    }
+
+    .card-wa:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px -8px rgba(140, 104, 54, .6);
+    }
+
+    /* 4. Play & Win Hub + Gift Concierge */
+    .luxe-dark {
+      background: var(--plum);
+      color: var(--ivory);
+      border-block: 1px solid rgba(227, 203, 160, .25);
+    }
+
+    .luxe-dark h2,
+    .luxe-dark h3,
+    .luxe-dark h4 {
+      color: var(--ivory)
+    }
+
+    .luxe-dark .eyebrow {
+      color: var(--gold-light)
+    }
+
+    .luxe-dark .sub {
+      color: #D4C5CE
+    }
+
+    .wallet-bar {
+      max-width: 860px;
+      margin: 0 auto 32px;
+      border: 1px solid rgba(227, 203, 160, .35);
+      background: rgba(255, 255, 255, .04);
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .wallet-title {
+      font-size: .78rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-light)
+    }
+
+    .wallet-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center
+    }
+
+    .treat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--gold-light);
+      padding: 5px 11px;
+      font-size: .8rem;
+      color: var(--ivory);
+      background: rgba(184, 147, 90, .16);
+    }
+
+    .treat-pill button {
+      color: var(--gold-light);
+      font-size: .74rem;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      text-decoration: underline
+    }
+
+    .hub-tiles {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hub-tile {
+      border: 1px solid rgba(227, 203, 160, .28);
+      padding: 16px 14px;
+      text-align: left;
+      background: rgba(255, 255, 255, .03);
+      transition: border-color .25s, background .25s, transform .25s;
+    }
+
+    .hub-tile small {
+      display: block;
+      font-size: .68rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 4px
+    }
+
+    .hub-tile strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.3rem;
+      font-weight: 500;
+      display: block
+    }
+
+    .hub-tile span {
+      font-size: .8rem;
+      color: #CBBBC5
+    }
+
+    .hub-tile[aria-selected="true"],
+    .hub-tile:hover {
+      border-color: var(--gold-light);
+      background: rgba(227, 203, 160, .11);
+      transform: translateY(-2px);
+    }
+
+    .game-stage {
+      border: 1px solid rgba(227, 203, 160, .35);
+      background: rgba(255, 255, 255, .03);
+      padding: 30px 22px;
+      min-height: 360px;
+    }
+
+    .stage-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 20px
+    }
+
+    .stage-head h3 {
+      font-size: 1.85rem;
+      color: var(--gold-light)
+    }
+
+    .sound-toggle {
+      border: 1px solid rgba(227, 203, 160, .35);
+      padding: 6px 12px;
+      font-size: .74rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+
+    /* Concierge Quiz */
+    .quiz-progress {
+      height: 3px;
+      background: rgba(255, 255, 255, .12);
+      margin-bottom: 22px;
+      overflow: hidden
+    }
+
+    .quiz-progress-bar {
+      height: 100%;
+      background: var(--gold-light);
+      transition: width .4s var(--ease)
+    }
+
+    .quiz-step {
+      animation: riseIn .35s var(--ease)
+    }
+
+    .quiz-q {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.6rem;
+      margin-bottom: 16px
+    }
+
+    .quiz-opts {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 10px
+    }
+
+    .quiz-opt {
+      border: 1px solid rgba(227, 203, 160, .4);
+      padding: 13px 16px;
+      text-align: left;
+      transition: background .2s, color .2s, border-color .2s;
+    }
+
+    .quiz-opt:hover {
+      background: var(--gold-light);
+      color: var(--plum);
+      border-color: var(--gold-light)
+    }
+
+    .quiz-picks {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 16px
+    }
+
+    .quiz-pick {
+      border: 1px solid rgba(227, 203, 160, .3);
+      padding: 16px;
+      background: rgba(255, 255, 255, .04);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-pick .badge {
+      font-size: .68rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold-light)
+    }
+
+    .quiz-pick h4 {
+      font-size: 1.3rem
+    }
+
+    .quiz-pick p {
+      font-size: .84rem;
+      color: #D4C5CE;
+      flex: 1
+    }
+
+    /* Scratch Card */
+    .scratch-box {
+      position: relative;
+      width: 100%;
+      max-width: 320px;
+      height: 140px;
+      margin: 18px auto;
+      background: var(--ivory);
+      color: var(--plum);
+      border: 2px solid var(--gold-light);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 12px;
+      overflow: hidden;
+    }
+
+    .scratch-prize strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      color: var(--plum)
+    }
+
+    .scratch-prize span {
+      font-size: .85rem;
+      color: var(--gold-dark);
+      letter-spacing: .12em;
+      text-transform: uppercase
+    }
+
+    .scratch-box canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      cursor: grab
+    }
+
+    /* Spin the Wheel */
+    .wheel-wrap {
+      position: relative;
+      width: 270px;
+      height: 270px;
+      margin: 14px auto
+    }
+
+    .wheel-pointer {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 4;
+      width: 0;
+      height: 0;
+      border-left: 11px solid transparent;
+      border-right: 11px solid transparent;
+      border-top: 20px solid var(--gold-light);
+      filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .4));
+      transform-origin: top center;
+    }
+
+    .wheel-pointer.tick {
+      transform: translateX(-50%) rotate(-12deg)
+    }
+
+    #wheelCanvas {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 3px solid var(--gold-light);
+      box-shadow: var(--shadow-lg)
+    }
+
+    /* Build a Hamper */
+    .hamper-layout {
+      display: grid;
+      grid-template-columns: 1.2fr .9fr;
+      gap: 22px;
+      align-items: start
+    }
+
+    .hamper-shelf {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+      gap: 10px
+    }
+
+    .hamper-item {
+      border: 1px solid rgba(227, 203, 160, .3);
+      padding: 12px 10px;
+      text-align: center;
+      background: rgba(255, 255, 255, .04);
+      cursor: grab;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .hamper-item:hover {
+      border-color: var(--gold-light);
+      transform: translateY(-2px)
+    }
+
+    .hamper-item strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.08rem;
+      margin-bottom: 2px
+    }
+
+    .hamper-item span {
+      font-size: .82rem;
+      color: var(--gold-light)
+    }
+
+    .hamper-basket {
+      border: 1px dashed var(--gold-light);
+      padding: 20px;
+      background: rgba(255, 255, 255, .05);
+      min-height: 220px;
+    }
+
+    .hamper-basket.over {
+      background: rgba(227, 203, 160, .16)
+    }
+
+    .hamper-list {
+      margin: 12px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px
+    }
+
+    .hamper-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .88rem;
+      border-bottom: 1px solid rgba(255, 255, 255, .1);
+      padding-bottom: 6px
+    }
+
+    /* Memory Match */
+    .memory-meta {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      font-size: .86rem;
+      color: var(--gold-light);
+      margin-bottom: 16px
+    }
+
+    .memory-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+
+    .mem-card {
+      aspect-ratio: 1/1;
+      position: relative;
+      perspective: 700px;
+    }
+
+    .mem-inner {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      transition: transform .45s var(--ease);
+    }
+
+    .mem-card.flipped .mem-inner,
+    .mem-card.matched .mem-inner {
+      transform: rotateY(180deg)
+    }
+
+    .mem-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold-light);
+    }
+
+    .mem-back {
+      background: linear-gradient(145deg, #3C2D3F, #251B27);
+      color: var(--gold-light);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.3rem;
+    }
+
+    .mem-front {
+      background: var(--ivory);
+      color: var(--plum);
+      transform: rotateY(180deg);
+      padding: 8px;
+    }
+
+    .mem-front svg {
+      width: 30px;
+      height: 30px;
+      stroke: var(--gold-dark);
+      fill: none;
+      stroke-width: 1.4
+    }
+
+    /* 5. Social Proof */
+    .testimonial-box {
+      max-width: 680px;
+      margin: 0 auto 56px;
+      text-align: center;
+      border: 1px solid var(--line);
+      background: #fff;
+      padding: 34px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .quote-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.35rem, 3.5vw, 1.8rem);
+      line-height: 1.4;
+      margin-bottom: 14px
+    }
+
+    .quote-author {
+      font-size: .82rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold-dark)
+    }
+
+    .carousel-ctrl {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      margin-top: 20px
+    }
+
+    .carousel-ctrl button {
+      border: 1px solid var(--line);
+      width: 34px;
+      height: 34px;
+      display: grid;
+      place-items: center
+    }
+
+    .ig-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 12px
+    }
+
+    .ig-tile {
+      position: relative;
+      aspect-ratio: 1/1;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: linear-gradient(155deg, var(--blush), var(--champ));
+      display: grid;
+      place-items: center;
+    }
+
+    .ig-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform .5s var(--ease)
+    }
+
+    .ig-tile:hover img {
+      transform: scale(1.06)
+    }
+
+    .ig-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(46, 34, 48, .58);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      padding: 10px;
+      text-align: center;
+      font-size: .78rem;
+      opacity: 0;
+      transition: opacity .25s;
+    }
+
+    .ig-tile:hover .ig-overlay {
+      opacity: 1
+    }
+
+    /* 6. FAQ */
+    .faq {
+      max-width: 740px;
+      margin: 0 auto
+    }
+
+    .faq details {
+      border-bottom: 1px solid var(--line);
+      padding: 16px 0
+    }
+
+    .faq summary {
+      cursor: pointer;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .faq summary::after {
+      content: "+";
+      color: var(--gold-dark);
+      font-size: 1.3rem
+    }
+
+    .faq details[open] summary::after {
+      content: "−"
+    }
+
+    .faq p {
+      margin-top: 8px;
+      color: var(--mute);
+      font-size: .94rem
+    }
+
+    /* Footer */
+    footer {
+      background: var(--ivory-deep);
+      border-top: 1px solid var(--line);
+      text-align: center;
+      padding: 48px 20px 100px;
+      color: var(--mute);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      margin: 14px 0
+    }
+
+    .footer-links a {
+      color: var(--gold-dark);
+      font-size: .86rem;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 2px
+    }
+
+    /* Sticky Mobile Bag Bar */
+    #bar {
+      position: fixed;
+      left: 16px;
+      right: 16px;
+      bottom: 14px;
+      z-index: 75;
+      max-width: 520px;
+      margin: 0 auto;
+      background: var(--plum);
+      color: var(--ivory);
+      padding: 12px 16px;
+      border: 1px solid rgba(227, 203, 160, .45);
+      box-shadow: var(--shadow-lg);
+      display: none;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    #bar button {
+      background: var(--gold);
+      color: #fff;
+      padding: 8px 18px;
+      font-size: .78rem;
+      letter-spacing: .1em;
+      text-transform: uppercase
+    }
+
+    /* Quick-View & Bag Drawers */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background: rgba(46, 34, 48, .58);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex
+    }
+
+    .qv-card {
+      background: var(--ivory);
+      width: 100%;
+      max-width: 680px;
+      max-height: 90vh;
+      overflow: auto;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      border: 1px solid var(--line);
+      position: relative;
+    }
+
+    .qv-media {
+      background: var(--blush);
+      min-height: 280px
+    }
+
+    .qv-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover
+    }
+
+    .qv-body {
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .close-x {
+      position: absolute;
+      top: 12px;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      border: 1px solid var(--line);
+      background: var(--ivory);
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+      z-index: 2;
+    }
+
+    #drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 115;
+      background: rgba(46, 34, 48, .55);
+      backdrop-filter: blur(3px);
+      display: none;
+      justify-content: flex-end;
+    }
+
+    #drawer.open {
+      display: flex
+    }
+
+    .sheet {
+      background: var(--ivory);
+      width: 100%;
+      max-width: 480px;
+      height: 100%;
+      overflow-y: auto;
+      padding: 28px 22px 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .sheet h2 {
+      text-align: left;
+      font-size: 2rem;
+      margin-bottom: 4px
+    }
+
+    .cart-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line)
+    }
+
+    .qty {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px
+    }
+
+    .qty button {
+      border: 1px solid var(--line);
+      width: 28px;
+      height: 28px;
+      background: #fff
+    }
+
+    .make-yours {
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line)
+    }
+
+    .make-yours h3 {
+      font-size: 1.45rem;
+      margin-bottom: 6px
+    }
+
+    .field {
+      margin-top: 12px
+    }
+
+    .field label {
+      display: block;
+      font-size: .82rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--mute);
+      margin-bottom: 4px
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--champ);
+      background: #fff;
+      color: var(--plum);
+    }
+
+    .swatches {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px
+    }
+
+    .swatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 11px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: .8rem;
+    }
+
+    .swatch i {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, .15);
+      display: inline-block
+    }
+
+    .swatch[aria-pressed="true"] {
+      border-color: var(--plum);
+      background: var(--ivory-deep);
+      font-weight: 500
+    }
+
+    .card-preview {
+      margin-top: 12px;
+      padding: 18px 16px;
+      background: #fff;
+      border: 1px solid var(--gold-light);
+      outline: 1px solid rgba(184, 147, 90, .25);
+      outline-offset: -6px;
+      text-align: center;
+    }
+
+    .card-preview small {
+      display: block;
+      font-size: .66rem;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin-bottom: 6px
+    }
+
+    .card-preview p {
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.35rem;
+      color: var(--plum);
+      min-height: 1.6em
+    }
+
+    .card-preview .to {
+      font-size: .8rem;
+      color: var(--mute);
+      margin-top: 4px;
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic
+    }
+
+    .coupon-row {
+      display: flex;
+      gap: 8px
+    }
+
+    .coupon-applied {
+      margin-top: 8px;
+      padding: 8px 10px;
+      background: rgba(184, 147, 90, .14);
+      border: 1px solid var(--gold-light);
+      font-size: .82rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .tot-box {
+      margin: 18px 0 6px;
+      text-align: right
+    }
+
+    .tot-box .tot {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.75rem;
+      color: var(--plum)
+    }
+
+    .tot-box small {
+      display: block;
+      color: var(--mute);
+      font-size: .78rem
+    }
+
+    .sheet-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 14px
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 80px;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--plum);
+      color: var(--ivory);
+      padding: 10px 18px;
+      font-size: .84rem;
+      border: 1px solid var(--gold-light);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 150;
+      transition: opacity .25s, transform .25s;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0)
+    }
+
+    #confettiCanvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 180
+    }
+
+    @media (max-width:768px) {
+      section {
+        padding: 56px 0
+      }
+
+      .trust-inner {
+        grid-template-columns: 1fr;
+        gap: 10px
+      }
+
+      .hamper-layout {
+        grid-template-columns: 1fr
+      }
+
+      .ig-grid {
+        grid-template-columns: repeat(3, 1fr)
+      }
+
+      .qv-card {
+        grid-template-columns: 1fr
+      }
+
+      .qv-media {
+        min-height: 220px
+      }
+    }
+
+    @media (max-width:520px) {
+      .header-inner {
+        padding: 10px 14px
+      }
+
+      .logo-text {
+        font-size: 1.05rem
+      }
+
+      .nav-links {
+        gap: 12px;
+        font-size: .74rem
+      }
+
+      .bag-btn {
+        padding: 6px 10px;
+        font-size: .74rem
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 12px
+      }
+
+      .card-body h3 {
+        font-size: 1.15rem
+      }
+
+      .card-body p {
+        font-size: .8rem
+      }
+
+      .memory-grid {
+        gap: 8px
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="seal-wrap">
+      <div class="wax-seal"><span>D</span></div>
+      <p>Day to Day Gifts</p>
+    </div>
+  </div>
+
+  <div id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <div class="countdown-bar" id="countdownBar" hidden>
+    <span id="countdownText"></span>
+    <span class="countdown-pills" id="countdownTimer"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="Day to Day Gifts home">
+        <span class="logo-mark">D</span>
+        <span class="logo-text">Day to Day Gifts</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#collection">Collection</a>
+        <a href="#play">Gift Finder</a>
+        <a href="#play" data-jump="scratch">Play</a>
+      </nav>
+      <button class="bag-btn" id="headerBagBtn" aria-label="Open shopping bag">
+        <span>Bag</span>
+        <span class="bag-count" id="headerBagCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-inner">
+        <span class="eyebrow">Curated in India · Hand-Wrapped</span>
+        <h1 class="gold-shimmer">Gifts that say<br>what words can’t</h1>
+        <p class="hero-lead">Bespoke keepsakes, handwritten notes, and effortless WhatsApp ordering for birthdays,
+          anniversaries, couples &amp; little ones.</p>
+
+        <div class="hero-stage">
+          <div class="gbox-wrap" id="gboxWrap">
+            <div class="gbox-rays" aria-hidden="true"></div>
+            <div class="gbox-particles" id="gboxParticles" aria-hidden="true"></div>
+            <div class="gbox" id="gbox" role="button" tabindex="0"
+              aria-label="Tap or drag the ribbon to untie the gift box">
+              <div class="gbox-lid">
+                <div class="gbox-bow"></div>
+              </div>
+              <div class="gbox-body"></div>
+            </div>
+          </div>
+          <p class="hero-hint" id="heroHint">Tap or drag the ribbon to untie</p>
+          <div class="hero-reveal-card" id="heroReveal" hidden></div>
+          <div class="hero-actions" id="heroActions" hidden>
+            <a class="btn btn-primary" href="#collection">Explore the collection</a>
+            <button class="btn btn-outline" id="replayBox" type="button">Replay unwrap</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TRUST STRIP -->
+    <div class="trust-strip">
+      <div class="trust-inner">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z" />
+          </svg>
+          <span>Hand-wrapped</span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          </svg>
+          <span>Handwritten note</span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M12 21s-7-4.35-9.5-8.5C.5 9 2.5 5 6.5 5c2.2 0 3.9 1.2 5.5 3 1.6-1.8 3.3-3 5.5-3 4 0 6 4 4 7.5C19 16.65 12 21 12 21z" />
+          </svg>
+          <span>Surprise delivery</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. COLLECTION -->
+    <section id="collection" class="reveal">
+      <div class="wrap">
+        <span class="eyebrow">The Boutique</span>
+        <h2>The Collection</h2>
+        <p class="sub">Each piece is wrapped to order in our signature ivory &amp; gold palette. Tap any gift to preview
+          or personalise.</p>
+
+        <div class="collection-bar">
+          <div class="filter-tabs" id="chips" role="group" aria-label="Filter gifts by category"></div>
+          <div class="sort-wrap">
+            <label for="sortSelect">Sort</label>
+            <select id="sortSelect" aria-label="Sort gifts by price">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to High</option>
+              <option value="high">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. PLAY & WIN + GIFT CONCIERGE HUB -->
+    <section class="luxe-dark reveal" id="play">
+      <div class="wrap">
+        <span class="eyebrow">Interactive Atelier</span>
+        <h2>Gift Concierge &amp; Play</h2>
+        <p class="sub">Find the right gift in five thoughtful steps, or play to unlock a treat code for your bag.</p>
+
+        <div class="wallet-bar">
+          <span class="wallet-title">Your Treats Wallet</span>
+          <div class="wallet-chips" id="walletChips">
+            <span class="small" style="color:#CBBBC5">Play any game below to collect a treat code.</span>
+          </div>
+        </div>
+
+        <div class="hub-tiles" role="tablist" aria-label="Interactive experiences">
+          <button class="hub-tile" role="tab" aria-selected="true" data-game="quiz" type="button">
+            <small>5 Questions</small><strong>Gift Concierge</strong><span>Personalised picks</span>
+          </button>
+          <button class="hub-tile" role="tab" aria-selected="false" data-game="scratch" type="button">
+            <small>Daily Treat</small><strong>Gold Scratch Card</strong><span>Win up to 5% off</span>
+          </button>
+          <button class="hub-tile" role="tab" aria-selected="false" data-game="wheel" type="button">
+            <small>Spin &amp; Win</small><strong>Fortune Wheel</strong><span>Weighted luxury prizes</span>
+          </button>
+          <button class="hub-tile" role="tab" aria-selected="false" data-game="hamper" type="button">
+            <small>Curate 3+</small><strong>Build a Hamper</strong><span>Free wrap bonus</span>
+          </button>
+          <button class="hub-tile" role="tab" aria-selected="false" data-game="memory" type="button">
+            <small>6 Pairs</small><strong>Memory Match</strong><span>Win a bonus code</span>
+          </button>
+        </div>
+
+        <div class="game-stage" id="gameStage"></div>
+      </div>
+    </section>
+
+    <!-- 5. SOCIAL PROOF -->
+    <section class="reveal" id="stories">
+      <div class="wrap">
+        <span class="eyebrow">Love Notes</span>
+        <h2>Words from our patrons</h2>
+        <p class="sub">Moments shared by customers across India.</p>
+
+        <div class="testimonial-box" aria-live="polite">
+          <p class="quote-text" id="quoteText"></p>
+          <span class="quote-author" id="quoteAuthor"></span>
+          <div class="carousel-ctrl">
+            <button id="prevQuote" type="button" aria-label="Previous testimonial">‹</button>
+            <span class="small" id="quoteIdx">1 / 3</span>
+            <button id="nextQuote" type="button" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+
+        <span class="eyebrow">@day_to_daygifts</span>
+        <h2 style="margin-bottom:26px">Seen on Instagram</h2>
+        <div class="ig-grid" id="igGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ -->
+    <section class="reveal" id="faq" style="padding-top:20px">
+      <div class="wrap faq">
+        <span class="eyebrow">Concierge Notes</span>
+        <h2>Good to know</h2>
+        <p class="sub">Everything you need before placing your WhatsApp order.</p>
+        <details>
+          <summary>How do I place an order?</summary>
+          <p>Add your chosen gifts to the bag, personalise your ribbon colour and card message, and tap <strong>Order on
+              WhatsApp</strong>. Your pre-filled message opens directly in WhatsApp for confirmation.</p>
+        </details>
+        <details>
+          <summary>How do I pay?</summary>
+          <p>Once our team confirms availability and any treat code discount on WhatsApp, you can pay easily via UPI,
+            GPay, or PhonePe.</p>
+        </details>
+        <details>
+          <summary>How long does delivery take?</summary>
+          <p>Select your preferred delivery date in the bag. Personalised gifts typically need 2 to 3 days for
+            handcrafting and wrapping.</p>
+        </details>
+        <details>
+          <summary>Can I send a surprise gift without calling the receiver?</summary>
+          <p>Yes. Toggle <strong>Surprise delivery</strong> in your bag so we coordinate discreetly and keep the reveal
+            intact.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="logo-text" style="margin-bottom:6px">Day to Day Gifts</p>
+    <p class="small">Hand-wrapped gifts, handwritten notes &amp; surprise delivery across India.</p>
+    <div class="footer-links">
+      <a href="https://instagram.com/day_to_daygifts" target="_blank" rel="noopener">Instagram @day_to_daygifts</a>
+      <a id="footerWa" href="#" target="_blank" rel="noopener">WhatsApp Concierge</a>
+    </div>
+    <p class="small">© <span id="yr"></span> Day to Day Gifts. All rights reserved.</p>
+  </footer>
+
+  <!-- Sticky Bag Bar -->
+  <div id="bar">
+    <span id="barTxt"></span>
+    <button id="open" type="button">View Bag</button>
+  </div>
+
+  <!-- Quick-View Modal -->
+  <div class="modal-backdrop" id="qvModal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="qv-card">
+      <button class="close-x" id="qvClose" type="button" aria-label="Close quick view">×</button>
+      <div class="qv-media" id="qvMedia"></div>
+      <div class="qv-body">
+        <small class="eyebrow" style="text-align:left;margin:0" id="qvCats"></small>
+        <h3 id="qvTitle" style="font-size:1.85rem"></h3>
+        <div class="card-price" id="qvPrice"></div>
+        <p id="qvDesc" style="color:var(--mute);font-size:.94rem"></p>
+        <div class="field">
+          <label for="qvNote">Mini personalisation note (optional)</label>
+          <input id="qvNote" placeholder="e.g. Name or short engraving">
+        </div>
+        <button class="btn btn-primary" id="qvAdd" type="button" style="margin-top:8px">Add to bag</button>
+        <a class="btn btn-outline" id="qvWa" href="#" target="_blank" rel="noopener">Order via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bag Drawer -->
+  <div id="drawer" role="dialog" aria-modal="true" aria-label="Your shopping bag">
+    <div class="sheet">
+      <button class="close-x" id="close" type="button" aria-label="Close bag">×</button>
+      <h2>Your bag</h2>
+      <p class="small" style="color:var(--mute);margin-bottom:14px">Review your gifts and personalise your wrapping.</p>
+
+      <div id="lines"></div>
+
+      <div class="make-yours">
+        <h3>Make it yours</h3>
+        <div class="field">
+          <label for="nm">Name on the gift (optional)</label>
+          <input id="nm" placeholder="e.g. Priya">
+        </div>
+        <div class="field">
+          <label for="msg">Message for the card (optional)</label>
+          <textarea id="msg" rows="2" placeholder="Happy birthday, wishing you endless joy!"></textarea>
+        </div>
+        <div class="card-preview" aria-live="polite">
+          <small>Live Handwritten Card Preview</small>
+          <p id="cardPreviewMsg">Your heartfelt note appears here…</p>
+          <div class="to" id="cardPreviewName"></div>
+        </div>
+
+        <div class="field">
+          <label>Gift-wrap ribbon colour</label>
+          <div class="swatches" id="wrapSwatches" role="group" aria-label="Gift wrap colour">
+            <button class="swatch" type="button" data-wrap="Blush" aria-pressed="true"><i
+                style="background:#F3DCD8"></i>Blush</button>
+            <button class="swatch" type="button" data-wrap="Ivory" aria-pressed="false"><i
+                style="background:#FBF7F2"></i>Ivory</button>
+            <button class="swatch" type="button" data-wrap="Plum" aria-pressed="false"><i
+                style="background:#2E2230"></i>Plum</button>
+            <button class="swatch" type="button" data-wrap="Sage" aria-pressed="false"><i
+                style="background:#C7D3C5"></i>Sage</button>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="dt">Delivery date</label>
+          <input id="dt" type="date">
+        </div>
+        <label style="display:flex;gap:8px;align-items:center;margin-top:12px;font-size:.88rem">
+          <input id="sur" type="checkbox" style="width:auto"> Surprise delivery (do not call the receiver)
+        </label>
+
+        <div class="field">
+          <label for="cp">Treat code (one per order)</label>
+          <div class="coupon-row">
+            <input id="cp" placeholder="e.g. DAYGIFT5">
+            <button class="btn btn-outline btn-sm" id="applyCp" type="button">Apply</button>
+          </div>
+          <div class="coupon-applied" id="couponApplied" hidden>
+            <span id="couponAppliedTxt"></span>
+            <button type="button" id="removeCp" style="text-decoration:underline;font-size:.78rem">Remove</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tot-box">
+        <div class="tot" id="tot">Total: ₹0</div>
+        <small>Final discount &amp; delivery confirmed by our team on WhatsApp.</small>
+      </div>
+
+      <div class="sheet-actions">
+        <a class="btn btn-primary" id="send" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
+        <button class="btn btn-outline" id="copyOrder" type="button">Copy order text</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // ===== EDIT THESE =====
+    const WA = "917604963 150"; // WhatsApp number with country code, no + or spaces
+    const STORE = "Day to Day Gifts";
+    const COUNTDOWN = {
+      date: "2027-02-10T23:59:59+05:30", // ISO date; banner hides automatically once passed
+      text: "Order before 10 Feb for Valentine’s delivery"
+    };
+    const P = [
+      {
+        "id": 1,
+        "n": "KitKat Rose Bouquet",
+        "p": 699,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Red roses and KitKat bars wrapped in sleek black and ivory ribbon.",
+        "img": "web/kitkat-rose-bouquet.jpg"
+      },
+      {
+        "id": 2,
+        "n": "Six-Panel Memory Frame",
+        "p": 799,
+        "e": "💐",
+        "c": "#E7E0FF",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Six-photo dark wood collage frame showcasing your favourite shared moments.",
+        "img": "web/six-panel-memory-frame.jpg"
+      },
+      {
+        "id": 3,
+        "n": "BTS Glitter Keychain",
+        "p": 149,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Purple shimmer resin keychain featuring the iconic BTS emblem.",
+        "img": "web/bts-glitter-resin-keychain.jpg"
+      },
+      {
+        "id": 4,
+        "n": "Floral Name Phone Case",
+        "p": 349,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner",
+          "family"
+        ],
+        "v": "cute",
+        "d": "Custom pastel phone case personalised with your name and floral accents.",
+        "img": "web/floral-name-phone-case.jpg",
+        "gallery": [
+          "web/floral-name-phone-case.jpg",
+          "web/floral-name-phone-case-2.jpg"
+        ]
+      },
+      {
+        "id": 5,
+        "n": "Cartoon Name Phone Case",
+        "p": 349,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Kids",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Playful custom phone case with cartoon art, name print and mini charm.",
+        "img": "web/cartoon-name-phone-case.jpg",
+        "gallery": [
+          "web/cartoon-name-phone-case.jpg",
+          "web/cartoon-name-phone-case-2.jpg",
+          "web/cartoon-name-phone-case-3.jpg"
+        ]
+      },
+      {
+        "id": 6,
+        "n": "Mom & Baby Phone Case",
+        "p": 349,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Minimalist ivory phone case featuring a tender mother-and-child illustration.",
+        "img": "web/mom-baby-phone-case.jpg"
+      },
+      {
+        "id": 7,
+        "n": "Heart Mosaic Frame",
+        "p": 599,
+        "e": "💐",
+        "c": "#E7E0FF",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Framed heart-shaped mosaic crafted from dozens of your favourite photos.",
+        "img": "web/heart-mosaic-photo-frame.jpg"
+      },
+      {
+        "id": 8,
+        "n": "Couple Resin Plaque",
+        "p": 699,
+        "e": "💐",
+        "c": "#D8F3E6",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Round resin keepsake on gold easel with dried florals, photo and names.",
+        "img": "web/couple-resin-name-plaque.jpg"
+      },
+      {
+        "id": 9,
+        "n": "Resin Alphabet Keychain",
+        "p": 149,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Blush pink resin initial keychain sparkling with gold foil flakes.",
+        "img": "web/resin-alphabet-keychain.jpg"
+      },
+      {
+        "id": 10,
+        "n": "Resin Keepsake Keychain",
+        "p": 149,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Clear resin round keychain preserving mini photos, stars or butterfly foil.",
+        "img": "web/resin-keepsake-keychain.jpg",
+        "gallery": [
+          "web/resin-keepsake-keychain.jpg",
+          "web/resin-keepsake-keychain-2.jpg"
+        ]
+      },
+      {
+        "id": 11,
+        "n": "Tamil Explosion Box",
+        "p": 899,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Anniversary"
+        ],
+        "w": [
+          "partner",
+          "friend",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Hexagonal purple surprise box filled with heartfelt Tamil birthday wishes.",
+        "img": "web/tamil-message-explosion-box.jpg"
+      },
+      {
+        "id": 12,
+        "n": "Best Friend Doodle Frame",
+        "p": 399,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Square black frame pairing your photo with playful hand-drawn doodles.",
+        "img": "web/best-friend-doodle-frame.jpg"
+      },
+      {
+        "id": 13,
+        "n": "Mini White Photo Frame",
+        "p": 249,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family",
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Compact ivory-white tabletop frame for a cherished portrait.",
+        "img": "web/mini-white-photo-frame.jpg"
+      },
+      {
+        "id": 14,
+        "n": "Magic Sequin Cushion",
+        "p": 449,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Kids",
+          "Budget"
+        ],
+        "w": [
+          "kid",
+          "family",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Reversible white sequin cushion that reveals your custom photo with a swipe.",
+        "img": "web/magic-sequin-photo-cushion.jpg"
+      },
+      {
+        "id": 15,
+        "n": "Long Distance Map Frame",
+        "p": 499,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Heart-cut map connecting two cities in a classic black frame.",
+        "img": "web/long-distance-map-frame.jpg"
+      },
+      {
+        "id": 16,
+        "n": "Strawberry Bunny Plush",
+        "p": 499,
+        "e": "🧸",
+        "c": "#FFE3EC",
+        "t": [
+          "Kids",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "kid",
+          "partner",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Soft white bunny plush tucked inside a cosy pink strawberry hood.",
+        "img": "web/strawberry-bunny-plush.jpg"
+      },
+      {
+        "id": 17,
+        "n": "Glowing Panda Lamp",
+        "p": 399,
+        "e": "🧸",
+        "c": "#E7E0FF",
+        "t": [
+          "Kids",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "kid",
+          "friend",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Warm-glowing panda night lamp holding a tiny red heart.",
+        "img": "web/glowing-panda-night-lamp.jpg",
+        "gallery": [
+          "web/glowing-panda-night-lamp.jpg",
+          "web/glowing-panda-night-lamp-2.jpg"
+        ]
+      },
+      {
+        "id": 18,
+        "n": "Scrunchie & KitKat Box",
+        "p": 449,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Curated gift box with satin scrunchies, KitKat, earrings and butterfly card.",
+        "img": "web/scrunchie-kitkat-gift-box.jpg"
+      },
+      {
+        "id": 19,
+        "n": "Pearl Hair Clip Set",
+        "p": 249,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family"
+        ],
+        "v": "cute",
+        "d": "Delicate pearl and pastel floral hair clips with matching bow earrings.",
+        "img": "web/pearl-floral-hair-clip-set.jpg",
+        "gallery": [
+          "web/pearl-floral-hair-clip-set.jpg",
+          "web/pearl-floral-hair-clip-set-2.jpg"
+        ]
+      },
+      {
+        "id": 20,
+        "n": "Lavender Accessories Set",
+        "p": 499,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Curated lavender bundle with floral clips, satin bow, scrunchie and necklace.",
+        "img": "web/lavender-accessories-hamper.jpg"
+      },
+      {
+        "id": 21,
+        "n": "Sleeping Pikachu Lamp",
+        "p": 399,
+        "e": "🧸",
+        "c": "#FFE3EC",
+        "t": [
+          "Kids",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "kid",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Soft warm-yellow sleeping Pikachu bedside lamp for anime fans.",
+        "img": "web/sleeping-pikachu-lamp.jpg"
+      },
+      {
+        "id": 22,
+        "n": "Custom Polaroid Set",
+        "p": 199,
+        "e": "💌",
+        "c": "#E7E0FF",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Set of matte polaroid prints paired with mini wooden clips and twine.",
+        "img": "web/custom-polaroid-prints-set.jpg",
+        "gallery": [
+          "web/custom-polaroid-prints-set.jpg",
+          "web/custom-polaroid-prints-set-2.jpg"
+        ]
+      },
+      {
+        "id": 23,
+        "n": "Tamil Wishes Portrait Frame",
+        "p": 449,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "family",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Classic black frame combining a portrait with warm Tamil birthday blessings.",
+        "img": "web/tamil-wishes-portrait-frame.jpg"
+      },
+      {
+        "id": 24,
+        "n": "Engraved Charm Wallet",
+        "p": 449,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "family",
+          "friend"
+        ],
+        "v": "useful",
+        "d": "Sleek black wallet with custom brass nameplate and bike or medical charm.",
+        "img": "web/engraved-charm-mens-wallet.jpg",
+        "gallery": [
+          "web/engraved-charm-mens-wallet.jpg",
+          "web/engraved-charm-mens-wallet-2.jpg"
+        ]
+      },
+      {
+        "id": 25,
+        "n": "Mr & Mrs Wallet Combo",
+        "p": 899,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Boxed navy couple wallet and clutch set with custom brass nameplates.",
+        "img": "web/mr-and-mrs-wallet-combo.jpg"
+      },
+      {
+        "id": 26,
+        "n": "Name Flask & Wallet Set",
+        "p": 999,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Anniversary"
+        ],
+        "w": [
+          "partner",
+          "family",
+          "friend"
+        ],
+        "v": "useful",
+        "d": "Custom name insulated flask, tan wallet and digital desk clock combo.",
+        "img": "web/flask-wallet-clock-combo.jpg"
+      },
+      {
+        "id": 27,
+        "n": "Watch & Wallet Gift Box",
+        "p": 999,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner",
+          "family"
+        ],
+        "v": "useful",
+        "d": "Luxury black box with engraved tan wallet, photo watch and keychain.",
+        "img": "web/mens-watch-wallet-gift-box.jpg"
+      },
+      {
+        "id": 28,
+        "n": "Group Collage Frame",
+        "p": 799,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Anniversary"
+        ],
+        "w": [
+          "friend",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Large framed photo collage celebrating cherished group and family memories.",
+        "img": "web/group-collage-tribute-frame.jpg",
+        "gallery": [
+          "web/group-collage-tribute-frame.jpg",
+          "web/group-collage-tribute-frame-2.jpg"
+        ]
+      },
+      {
+        "id": 29,
+        "n": "Baby Birth Stats Frame",
+        "p": 549,
+        "e": "🧸",
+        "c": "#FFF1C6",
+        "t": [
+          "Kids",
+          "Birthday"
+        ],
+        "w": [
+          "family"
+        ],
+        "v": "cute",
+        "d": "Framed newborn keepsake featuring birth date, time, weight and baby photos.",
+        "img": "web/newborn-birth-stats-frame.jpg",
+        "gallery": [
+          "web/newborn-birth-stats-frame.jpg",
+          "web/newborn-birth-stats-frame-2.jpg"
+        ]
+      },
+      {
+        "id": 30,
+        "n": "Floral Resin Heart",
+        "p": 699,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Deep resin heart plaque with preserved petals and gold date on wooden easel.",
+        "img": "web/floral-resin-heart-easel.jpg"
+      },
+      {
+        "id": 31,
+        "n": "Glowing Resin Photo Orb",
+        "p": 699,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Illuminated round resin keepsake with embedded photo and heartfelt quote.",
+        "img": "web/glowing-resin-photo-orb.jpg"
+      },
+      {
+        "id": 32,
+        "n": "Pearl Embroidery Hoop",
+        "p": 699,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Anniversary"
+        ],
+        "w": [
+          "family",
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Pearl-bordered hoop frame with hand-stitched roses, satin bow and photo.",
+        "img": "web/pearl-embroidery-hoop-frame.jpg"
+      },
+      {
+        "id": 33,
+        "n": "Floral Resin Memory Plaque",
+        "p": 799,
+        "e": "💐",
+        "c": "#D8F3E6",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Round resin plaque adorned with dried roses, pearls and four mini photos.",
+        "img": "web/floral-resin-memory-plaque.jpg"
+      },
+      {
+        "id": 34,
+        "n": "Pressed Petal Keychain",
+        "p": 179,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Round resin keychain preserving real crimson petals and gold leaf.",
+        "img": "web/pressed-petal-resin-keychain.jpg"
+      },
+      {
+        "id": 35,
+        "n": "Resin Coaster Trio",
+        "p": 499,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "family",
+          "friend"
+        ],
+        "v": "useful",
+        "d": "Set of three handcrafted resin coasters with dried florals and gold flakes.",
+        "img": "web/gold-flake-resin-coasters.jpg"
+      },
+      {
+        "id": 36,
+        "n": "Couple Thumbprint Stand",
+        "p": 899,
+        "e": "💐",
+        "c": "#FFE3EC",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Black and gold acrylic keepsake featuring couple photo, names and thumbprints.",
+        "img": "web/couple-thumbprint-acrylic-stand.jpg"
+      },
+      {
+        "id": 37,
+        "n": "Backlit Name Wreath",
+        "p": 899,
+        "e": "💐",
+        "c": "#E7E0FF",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Warm LED-backlit heart wreath customised with your couple names.",
+        "img": "web/backlit-couple-name-wreath.jpg"
+      },
+      {
+        "id": 38,
+        "n": "LED Heart Photo Wheel",
+        "p": 999,
+        "e": "💐",
+        "c": "#D8F3E6",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "RGB-lit circular photo collage accented with red roses and remote control.",
+        "img": "web/led-heart-photo-wheel.jpg"
+      },
+      {
+        "id": 39,
+        "n": "Heart Box Mini Surprise",
+        "p": 349,
+        "e": "💌",
+        "c": "#FFF1C6",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Pink heart box with KitKat, wooden heart keychain and mini photo bottle.",
+        "img": "web/heart-box-mini-surprise.jpg"
+      },
+      {
+        "id": 40,
+        "n": "Name-on-Rice Bottle",
+        "p": 149,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Tiny glass vial keychain holding your custom name written on a rice grain.",
+        "img": "web/name-on-rice-bottle-keychain.jpg",
+        "gallery": [
+          "web/name-on-rice-bottle-keychain.jpg",
+          "web/name-on-rice-bottle-keychain-2.jpg"
+        ]
+      },
+      {
+        "id": 41,
+        "n": "Heart Mosaic Cutout",
+        "p": 599,
+        "e": "💐",
+        "c": "#FFE3EC",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Freestanding heart-shaped photo board arranged from 40+ mini memories.",
+        "img": "web/heart-mosaic-cutout-board.jpg"
+      },
+      {
+        "id": 42,
+        "n": "Glitter Resin Heart Tray",
+        "p": 399,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Sparkling rose-gold resin heart tray for rings, trinkets or keys.",
+        "img": "web/glitter-resin-heart-tray.jpg"
+      },
+      {
+        "id": 43,
+        "n": "Line-Art Photo Frame",
+        "p": 399,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family"
+        ],
+        "v": "cute",
+        "d": "Square frame turning your group photo into clean black-and-white line art.",
+        "img": "web/minimalist-line-art-frame.jpg"
+      },
+      {
+        "id": 44,
+        "n": "Birthday Mug Hamper",
+        "p": 899,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday"
+        ],
+        "w": [
+          "friend",
+          "partner",
+          "family"
+        ],
+        "v": "cute",
+        "d": "Printed gift box with custom mug, Ferrero Rocher, polaroids and floral card.",
+        "img": "web/birthday-mug-polaroid-hamper.jpg"
+      },
+      {
+        "id": 45,
+        "n": "Ferris Wheel Photo Frame",
+        "p": 799,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner",
+          "family",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Rotating wooden Ferris wheel displaying six of your favourite photos.",
+        "img": "web/wooden-ferris-wheel-frame.jpg"
+      },
+      {
+        "id": 46,
+        "n": "Engraved Couple Kada",
+        "p": 299,
+        "e": "💌",
+        "c": "#FFE3EC",
+        "t": [
+          "Couple",
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Sleek silver-finish cuff bracelet custom engraved with both your names.",
+        "img": "web/engraved-couple-kada-bracelet.jpg"
+      },
+      {
+        "id": 47,
+        "n": "Sister Love Collage Frame",
+        "p": 549,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Anniversary"
+        ],
+        "w": [
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Crisp white frame pairing a heartfelt sister note with a photo collage.",
+        "img": "web/sister-love-collage-frame.jpg"
+      },
+      {
+        "id": 48,
+        "n": "Custom Gold Cake Topper",
+        "p": 199,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "family",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Laser-cut metallic gold acrylic topper customised with your occasion and date.",
+        "img": "web/custom-gold-cake-topper.jpg"
+      },
+      {
+        "id": 49,
+        "n": "LED Alphabet Photo Lamp",
+        "p": 599,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Kids"
+        ],
+        "w": [
+          "friend",
+          "partner",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Illuminated initial letter lamp adorned with mini photos and a crown.",
+        "img": "web/led-alphabet-photo-lamp.jpg"
+      },
+      {
+        "id": 50,
+        "n": "Photo Engraved Tan Wallet",
+        "p": 499,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "family"
+        ],
+        "v": "useful",
+        "d": "Warm tan wallet laser-engraved with couple portrait, nameplate and charm.",
+        "img": "web/photo-engraved-tan-wallet.jpg"
+      },
+      {
+        "id": 51,
+        "n": "Galaxy Quote Frame",
+        "p": 399,
+        "e": "💌",
+        "c": "#FFE3EC",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Black frame featuring cosmic illustrations and a sweet handwritten-style quote.",
+        "img": "web/galaxy-quote-photo-frame.jpg"
+      },
+      {
+        "id": 52,
+        "n": "Special Date Calendar Frame",
+        "p": 499,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Anniversary",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Black collage frame highlighting your special month and date.",
+        "img": "web/calendar-date-photo-frame.jpg"
+      },
+      {
+        "id": 53,
+        "n": "Split-Heart Keychain Pair",
+        "p": 249,
+        "e": "💌",
+        "c": "#D8F3E6",
+        "t": [
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Matching two-piece resin keychains that join together into a single heart.",
+        "img": "web/couple-split-heart-keychain.jpg",
+        "gallery": [
+          "web/couple-split-heart-keychain.jpg",
+          "web/couple-split-heart-keychain-2.jpg"
+        ]
+      },
+      {
+        "id": 54,
+        "n": "Preserved Rose Platter",
+        "p": 899,
+        "e": "💐",
+        "c": "#FFF1C6",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Round resin keepsake platter with dried yellow roses, pearls and gold date.",
+        "img": "web/preserved-rose-engagement-platter.jpg"
+      },
+      {
+        "id": 55,
+        "n": "Love Story Milestone Plaque",
+        "p": 749,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Couple"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Scalloped resin plaque chronicling your first call, first meet and wedding date.",
+        "img": "web/love-story-milestone-plaque.jpg"
+      },
+      {
+        "id": 56,
+        "n": "Mini Flip Photo Album",
+        "p": 249,
+        "e": "💌",
+        "c": "#FFE3EC",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "cute",
+        "d": "Pocket-sized custom flip album holding your favourite snapshots.",
+        "img": "web/mini-flip-photo-album.jpg",
+        "gallery": [
+          "web/mini-flip-photo-album.jpg",
+          "web/mini-flip-photo-album-2.jpg"
+        ]
+      },
+      {
+        "id": 57,
+        "n": "Custom Photo Wall Clock",
+        "p": 499,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday",
+          "Kids",
+          "Budget"
+        ],
+        "w": [
+          "family",
+          "kid"
+        ],
+        "v": "useful",
+        "d": "Square acrylic wall clock personalised with a crisp portrait.",
+        "img": "web/custom-photo-wall-clock.jpg"
+      },
+      {
+        "id": 58,
+        "n": "Sibling Dual-Photo Frame",
+        "p": 399,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Kids",
+          "Budget"
+        ],
+        "w": [
+          "family",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Vertical black frame with two scalloped cutouts for sibling portraits.",
+        "img": "web/sibling-dual-photo-frame.jpg"
+      },
+      {
+        "id": 59,
+        "n": "Couple Heart Keychain",
+        "p": 149,
+        "e": "💌",
+        "c": "#FFF1C6",
+        "t": [
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Glossy white heart keychain printed with couple names and tiny roses.",
+        "img": "web/couple-heart-printed-keychain.jpg"
+      },
+      {
+        "id": 60,
+        "n": "3D Illusion LED Lamp",
+        "p": 699,
+        "e": "💐",
+        "c": "#FFE0D0",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "Engraved acrylic heart LED lamp glowing in warm gold or cool blue.",
+        "img": "web/3d-illusion-led-photo-lamp.jpg",
+        "gallery": [
+          "web/3d-illusion-led-photo-lamp.jpg",
+          "web/3d-illusion-led-photo-lamp-2.jpg"
+        ]
+      },
+      {
+        "id": 61,
+        "n": "Sibling Tamil Name Standee",
+        "p": 449,
+        "e": "🎁",
+        "c": "#FFE3EC",
+        "t": [
+          "Birthday",
+          "Kids",
+          "Budget"
+        ],
+        "w": [
+          "family",
+          "kid"
+        ],
+        "v": "cute",
+        "d": "Cute illustrated brother-sister tabletop standee with Tamil birthday wishes.",
+        "img": "web/sibling-tamil-name-standee.jpg"
+      },
+      {
+        "id": 62,
+        "n": "Spotify Song Keychain",
+        "p": 179,
+        "e": "💌",
+        "c": "#E7E0FF",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "useful",
+        "d": "Black acrylic keychain featuring your photo and custom music player bar.",
+        "img": "web/spotify-song-acrylic-keychain.jpg"
+      },
+      {
+        "id": 63,
+        "n": "Mini Calendar Heart Frame",
+        "p": 499,
+        "e": "💐",
+        "c": "#D8F3E6",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "partner"
+        ],
+        "v": "romantic",
+        "d": "Tall black frame with couple photo, floating hearts and mini tear-off calendar.",
+        "img": "web/mini-calendar-heart-frame.jpg"
+      },
+      {
+        "id": 64,
+        "n": "Custom Photo Ceramic Mug",
+        "p": 249,
+        "e": "🎁",
+        "c": "#FFF1C6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family",
+          "partner"
+        ],
+        "v": "useful",
+        "d": "White ceramic mug wrapped in a floral border and custom portrait.",
+        "img": "web/custom-photo-ceramic-mug.jpg"
+      },
+      {
+        "id": 65,
+        "n": "Round Photo Keychain",
+        "p": 129,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family",
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Compact circular keychain preserving your favourite portrait.",
+        "img": "web/round-photo-resin-keychain.jpg"
+      },
+      {
+        "id": 66,
+        "n": "12-Photo Collage Clock",
+        "p": 599,
+        "e": "💐",
+        "c": "#FFE3EC",
+        "t": [
+          "Anniversary",
+          "Birthday"
+        ],
+        "w": [
+          "family",
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Round black wall clock displaying twelve custom mini photos around the dial.",
+        "img": "web/circular-collage-wall-clock.jpg"
+      },
+      {
+        "id": 67,
+        "n": "Glowing Photo Moon Lamp",
+        "p": 699,
+        "e": "💐",
+        "c": "#E7E0FF",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Birthday"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "romantic",
+        "d": "3D glowing sphere lamp printed with your custom couple portrait.",
+        "img": "web/glowing-photo-moon-lamp.jpg"
+      },
+      {
+        "id": 68,
+        "n": "Pop-Up Photo Cube Box",
+        "p": 499,
+        "e": "🎁",
+        "c": "#D8F3E6",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "cute",
+        "d": "Black surprise cube box opening to reveal framed photo panels.",
+        "img": "web/pop-up-photo-cube-box.jpg"
+      },
+      {
+        "id": 69,
+        "n": "Acrylic Name Cutout",
+        "p": 499,
+        "e": "💐",
+        "c": "#FFF1C6",
+        "t": [
+          "Anniversary",
+          "Couple",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "family"
+        ],
+        "v": "romantic",
+        "d": "Laser-cut infinity or gold script acrylic name plaque for desks or walls.",
+        "img": "web/custom-acrylic-name-cutout.jpg",
+        "gallery": [
+          "web/custom-acrylic-name-cutout.jpg",
+          "web/custom-acrylic-name-cutout-2.jpg"
+        ]
+      },
+      {
+        "id": 70,
+        "n": "Floral Oval Keychain",
+        "p": 149,
+        "e": "🎁",
+        "c": "#FFE0D0",
+        "t": [
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "friend",
+          "family"
+        ],
+        "v": "cute",
+        "d": "Oval resin keychain with pink and blue florals and a delicate tassel.",
+        "img": "web/floral-oval-resin-keychain.jpg"
+      },
+      {
+        "id": 71,
+        "n": "Custom Date Keychain",
+        "p": 149,
+        "e": "💌",
+        "c": "#FFE3EC",
+        "t": [
+          "Couple",
+          "Birthday",
+          "Budget"
+        ],
+        "w": [
+          "partner",
+          "friend"
+        ],
+        "v": "useful",
+        "d": "Crisp miniature date-plate keychain commemorating your milestone.",
+        "img": "web/custom-date-acrylic-keychain.jpg"
+      },
+      {
+        "id": 72,
+        "n": "Bike Number Standee",
+        "p": 599,
+        "e": "🎁",
+        "c": "#E7E0FF",
+        "t": [
+          "Birthday"
+        ],
+        "w": [
+          "friend",
+          "partner"
+        ],
+        "v": "useful",
+        "d": "Detailed motorcycle cutout mounted on a custom registration number base.",
+        "img": "web/bike-number-plate-standee.jpg",
+        "gallery": [
+          "web/bike-number-plate-standee.jpg",
+          "web/bike-number-plate-standee-2.jpg"
+        ]
+      }
+    ];
+    const PRODUCTS = P.map(x => ({ ...x, name: x.n, price: x.p, categories: x.t, who: x.w, vibe: x.v, color: x.c, image: x.img, description: x.d }));
+    const COUPONS = {
+      DAYGIFT5: { label: "5% off your order", rate: 0.05 },
+      FREECARD: { label: "Complimentary handwritten card" },
+      FREEWRAP: { label: "Complimentary luxury gift wrap" },
+      WHEEL10: { label: "10% off treat", rate: 0.10 },
+      MEMORY10: { label: "Memory Match bonus: 10% off", rate: 0.10 },
+      HAMPERWRAP: { label: "Free hamper luxury wrap" }
+    };
+    const WHEEL_PRIZES = [
+      { label: "5% Off", code: "DAYGIFT5", weight: 30, color: "#F3DCD8" },
+      { label: "Free Card", code: "FREECARD", weight: 25, color: "#EADBC8" },
+      { label: "Free Wrap", code: "FREEWRAP", weight: 25, color: "#FBF7F2" },
+      { label: "10% Off", code: "WHEEL10", weight: 10, color: "#E3CBA0" },
+      { label: "Try Again", code: "", weight: 10, color: "#D8C5CE" }
+    ];
+    const TESTIMONIALS = [
+      { quote: "The wax-sealed note and blush ribbon made my sister tear up before she even opened the box.", author: "Ananya R. · Mumbai" },
+      { quote: "Ordered a surprise anniversary hamper on WhatsApp at noon and the entire experience felt effortless.", author: "Rohan & Meera · Bengaluru" },
+      { quote: "Every detail looks like a luxury patisserie box. Easily my go-to gift boutique on Instagram.", author: "Kavya S. · Delhi" }
+    ];
+    const IG_POSTS = [
+      { img: "web/kitkat-rose-bouquet.jpg", caption: "KitKat & rose bouquets" },
+      { img: "web/couple-resin-name-plaque.jpg", caption: "Resin couple plaques" },
+      { img: "web/tamil-message-explosion-box.jpg", caption: "Tamil explosion boxes" },
+      { img: "web/custom-polaroid-prints-set.jpg", caption: "Polaroid keepsake sets" },
+      { img: "web/birthday-mug-polaroid-hamper.jpg", caption: "Birthday mug hampers" },
+      { img: "web/glowing-photo-moon-lamp.jpg", caption: "Glowing photo moon lamps" }
+    ];
+    // ======================
+
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+    const rs = n => "₹" + Number(n).toLocaleString("en-IN");
+    const lsGet = (k, fb) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch { return fb; } };
+    const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { } };
+
+    const ICON_SVG = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg>`;
+    window.imgFallback = function (img, bg, em) {
+      const d = document.createElement("div");
+      d.className = "img-fallback";
+      if (bg) d.style.background = bg;
+      d.innerHTML = em ? `<span style="font-size:3rem">${em}</span>` : ICON_SVG;
+      img.replaceWith(d);
+    };
+    function productMediaHTML(src, alt, cls = "", bg = "", em = "") {
+      return `<img class="${cls}" src="${src}" alt="${alt}" loading="lazy" onerror="imgFallback(this,'${bg}','${em}')">`;
+    }
+
+    let cart = lsGet("d2d_cart", {});
+    let wishlist = lsGet("d2d_wish", []);
+    let wallet = lsGet("d2d_wallet", []);
+    let activeCoupon = lsGet("d2d_coupon", "");
+    let wrapColor = "Blush";
+    let soundOn = false;
+    let audioCtx = null;
+
+    function playTone(freq = 520, dur = 0.08) {
+      if (!soundOn) return;
+      try {
+        audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+        osc.type = "sine"; osc.frequency.value = freq;
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(); osc.stop(audioCtx.currentTime + dur);
+      } catch { }
+    }
+
+    function toast(msg) {
+      const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+      clearTimeout(t._tm); t._tm = setTimeout(() => t.classList.remove("show"), 2400);
+    }
+
+    // Confetti burst
+    function launchConfetti() {
+      if (window.matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+      const cv = $("#confettiCanvas"), cx = cv.getContext("2d");
+      cv.width = innerWidth; cv.height = innerHeight;
+      const cols = ["#B8935A", "#E3CBA0", "#F3DCD8", "#2E2230", "#EADBC8"];
+      const pts = Array.from({ length: 55 }, () => ({
+        x: innerWidth / 2 + (Math.random() - .5) * 140, y: innerHeight * 0.45,
+        vx: (Math.random() - .5) * 9, vy: -Math.random() * 9 - 3,
+        s: Math.random() * 6 + 4, c: cols[Math.floor(Math.random() * cols.length)], a: 1
+      }));
+      let frame = 0;
+      function tick() {
+        cx.clearRect(0, 0, cv.width, cv.height);
+        pts.forEach(p => {
+          p.x += p.vx; p.y += p.vy; p.vy += 0.28; p.a -= 0.014;
+          if (p.a > 0) { cx.globalAlpha = p.a; cx.fillStyle = p.c; cx.fillRect(p.x, p.y, p.s, p.s * 0.6); }
+        });
+        if (++frame < 80) requestAnimationFrame(tick); else cx.clearRect(0, 0, cv.width, cv.height);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // Loader, Scroll Progress & Parallax
+    window.addEventListener("load", () => {
+      setTimeout(() => $("#loader").classList.add("done"), 450);
+    });
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement;
+      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight || 1)) * 100;
+      $("#scrollProgress").style.width = pct + "%";
+      if (!window.matchMedia("(prefers-reduced-motion:reduce)").matches) {
+        const y = Math.min(window.scrollY * 0.14, 40);
+        $(".hero-inner").style.transform = `translateY(${y}px)`;
+      }
+    }, { passive: true });
+
+    const revObs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); revObs.unobserve(e.target); } });
+    }, { threshold: 0, rootMargin: "0px 0px -20px 0px" });
+    $$(".reveal").forEach(el => revObs.observe(el));
+
+    // Countdown Banner
+    function initCountdown() {
+      const target = new Date(COUNTDOWN.date).getTime();
+      if (isNaN(target) || Date.now() >= target) return;
+      $("#countdownBar").hidden = false;
+      $("#countdownText").innerHTML = `<strong>Limited Dispatch:</strong> ${COUNTDOWN.text}`;
+      const upd = () => {
+        const diff = target - Date.now();
+        if (diff <= 0) { $("#countdownBar").hidden = true; return; }
+        const d = Math.floor(diff / 86400000), h = Math.floor((diff % 86400000) / 3600000), m = Math.floor((diff % 3600000) / 60000);
+        $("#countdownTimer").innerHTML = `<span>${d}d</span><span>${h}h</span><span>${m}m</span>`;
+      };
+      upd(); setInterval(upd, 30000);
+    }
+
+    // Hero Gift Box Unwrap
+    (function initHeroBox() {
+      const wrap = $("#gboxWrap"), box = $("#gbox"), pts = $("#gboxParticles");
+      pts.innerHTML = Array.from({ length: 14 }, (_, i) => {
+        const ang = (i / 14) * Math.PI * 2, dist = 55 + Math.random() * 55;
+        return `<span class="gbox-p" style="--tx:${Math.cos(ang) * dist}px;--ty:${Math.sin(ang) * dist}px"></span>`;
+      }).join("");
+
+      const feat = PRODUCTS[0];
+      $("#heroReveal").innerHTML = `
+    <div class="hero-reveal-thumb">${productMediaHTML(feat.image, feat.name)}</div>
+    <div class="hero-reveal-info">
+      <small>Featured Reveal</small>
+      <h3>${feat.name}</h3>
+      <div class="price">${rs(feat.price)}</div>
+    </div>
+    <button class="btn btn-primary btn-sm" id="heroAddBtn" type="button">Add</button>`;
+
+      function unwrap() {
+        if (wrap.classList.contains("open")) return;
+        wrap.classList.add("untying");
+        setTimeout(() => {
+          wrap.classList.remove("untying");
+          wrap.classList.add("open");
+          $("#heroHint").hidden = true;
+          $("#heroReveal").hidden = false;
+          $("#heroActions").hidden = false;
+          launchConfetti(); playTone(660, 0.14);
+        }, 180);
+      }
+      let startY = null;
+      box.addEventListener("pointerdown", e => { startY = e.clientY; });
+      box.addEventListener("pointermove", e => { if (startY !== null && Math.abs(e.clientY - startY) > 16) { startY = null; unwrap(); } });
+      box.addEventListener("click", unwrap);
+      box.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); unwrap(); } });
+      $("#replayBox").onclick = () => {
+        wrap.classList.remove("open", "untying");
+        $("#heroHint").hidden = false; $("#heroReveal").hidden = true; $("#heroActions").hidden = true;
+      };
+      $("#heroAddBtn").onclick = () => addToCart(feat.id);
+    })();
+
+    // Collection: Filters, Sort, Cards, Wishlist, Quick View
+    const FILTERS = ["All", "Birthday", "Anniversary", "Couple", "Kids", "Under ₹500", "Saved ♡"];
+    let curFilter = "All", curSort = "featured";
+
+    function hasCategory(f) {
+      if (f === "All" || f === "Saved ♡") return true;
+      if (f === "Under ₹500") return P.some(x => x.p < 500);
+      return P.some(x => x.t.includes(f));
+    }
+    function drawChips() {
+      $("#chips").innerHTML = FILTERS.filter(hasCategory).map(f => `<button class="filter-tab" type="button" aria-pressed="${f === curFilter}" data-f="${f}">${f}</button>`).join("");
+    }
+    function filteredProducts() {
+      let list = PRODUCTS.filter(p => {
+        if (curFilter === "All") return true;
+        if (curFilter === "Under ₹500") return p.price < 500;
+        if (curFilter === "Saved ♡") return wishlist.includes(p.id);
+        return p.categories.includes(curFilter);
+      });
+      if (curSort === "low") list = [...list].sort((a, b) => a.price - b.price);
+      if (curSort === "high") list = [...list].sort((a, b) => b.price - a.price);
+      return list;
+    }
+    function drawGrid() {
+      const list = filteredProducts();
+      const grid = $("#grid");
+      if (!list.length) {
+        grid.innerHTML = `<p class="sub" style="grid-column:1/-1;margin:20px auto">No gifts in this view yet. Tap the heart on any gift to save it here.</p>`;
+        return;
+      }
+      grid.innerHTML = list.map(p => {
+        const slides = (p.gallery && p.gallery.length ? p.gallery : [p.image]);
+        const saved = wishlist.includes(p.id);
+        const hasSwap = slides.length > 1;
+        return `<article class="product-card" data-id="${p.id}">
+      <div class="arch-frame ${hasSwap ? "has-swap" : ""}" style="--card-bg:${p.color}">
+        <button class="wish-btn ${saved ? "saved" : ""}" type="button" data-wish="${p.id}" aria-label="${saved ? "Remove from wishlist" : "Save to wishlist"}">
+          <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.5 9 2.5 5 6.5 5c2.2 0 3.9 1.2 5.5 3 1.6-1.8 3.3-3 5.5-3 4 0 6 4 4 7.5C19 16.65 12 21 12 21z"/></svg>
+        </button>
+        ${hasSwap ? productMediaHTML(slides[1], p.name + " alternate view", "swap-second", p.color, p.e) : ""}
+        <div class="gallery-track">${slides.map(s => `<div class="gallery-slide">${productMediaHTML(s, p.name, "", p.color, p.e)}</div>`).join("")}</div>
+        ${slides.length > 1 ? `<div class="slide-dots">${slides.map((_, i) => `<button class="slide-dot ${i === 0 ? "active" : ""}" type="button" data-slide="${i}" aria-label="View photo ${i + 1}"></button>`).join("")}</div>` : ""}
+        <button class="qv-trigger" type="button" data-qv="${p.id}">Quick view</button>
+      </div>
+      <div class="card-body">
+        <h3>${p.name}</h3>
+        <p>${p.description}</p>
+        <div class="card-price">${rs(p.price)}</div>
+        <div class="card-actions">
+          <button class="card-add" type="button" data-add="${p.id}">Add to bag</button>
+          <a class="card-wa" href="${singleWaLink(p)}" target="_blank" rel="noopener">Order via WhatsApp</a>
+        </div>
+      </div>
+    </article>`;
+      }).join("");
+
+      // Sync gallery dot active state on swipe
+      $$(".gallery-track").forEach(tr => {
+        tr.addEventListener("scroll", () => {
+          const idx = Math.round(tr.scrollLeft / (tr.clientWidth || 1));
+          const dots = tr.parentElement.querySelectorAll(".slide-dot");
+          dots.forEach((d, i) => d.classList.toggle("active", i === idx));
+        }, { passive: true });
+      });
+    }
+
+    $("#chips").onclick = e => {
+      const f = e.target.dataset.f; if (!f || f === curFilter) return;
+      curFilter = f; drawChips();
+      const cards = $$(".product-card");
+      cards.forEach(c => c.classList.add("filtering"));
+      setTimeout(drawGrid, 150);
+    };
+    $("#sortSelect").onchange = e => { curSort = e.target.value; drawGrid(); };
+
+    $("#grid").addEventListener("click", e => {
+      if (e.target.closest("button")) return;
+      const frame = e.target.closest(".arch-frame.has-swap");
+      if (frame) frame.classList.toggle("swapped");
+    });
+    $("#grid").onclick = e => {
+      const t = e.target.closest("button"); if (!t) return;
+      if (t.dataset.add) {
+        addToCart(+t.dataset.add);
+        t.textContent = "Added ✓"; t.classList.add("added");
+        setTimeout(() => { t.textContent = "Add to bag"; t.classList.remove("added"); }, 900);
+      } else if (t.dataset.wish) {
+        const id = +t.dataset.wish;
+        wishlist = wishlist.includes(id) ? wishlist.filter(x => x !== id) : [...wishlist, id];
+        lsSet("d2d_wish", wishlist);
+        drawGrid();
+        toast(wishlist.includes(id) ? "Saved to your wishlist ♡" : "Removed from wishlist");
+      } else if (t.dataset.qv) {
+        openQuickView(+t.dataset.qv);
+      } else if (t.dataset.slide !== undefined) {
+        const track = t.closest(".arch-frame").querySelector(".gallery-track");
+        track.scrollTo({ left: track.clientWidth * Number(t.dataset.slide), behavior: "smooth" });
+      }
+    };
+
+    // Quick View Modal
+    let qvProductId = null;
+    function singleWaLink(p, note = "") {
+      let t = `Hi ${STORE}! 🎁 I'd like to order:\n• 1 x ${p.name} (${rs(p.price)})\nTotal: ${rs(p.price)}\n`;
+      if (note.trim()) t += `Personalisation: ${note.trim()}\n`;
+      t += `\nPlease confirm availability and payment details. Thank you!`;
+      return `https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+    }
+
+    function openQuickView(id) {
+      const p = PRODUCTS.find(x => x.id === id); if (!p) return;
+      qvProductId = id;
+      $("#qvMedia").innerHTML = productMediaHTML(p.image, p.name);
+      $("#qvCats").textContent = p.categories.join(" · ");
+      $("#qvTitle").textContent = p.name;
+      $("#qvPrice").textContent = rs(p.price);
+      $("#qvDesc").textContent = p.description;
+      $("#qvNote").value = "";
+      $("#qvWa").href = singleWaLink(p);
+      $("#qvNote").oninput = () => { $("#qvWa").href = singleWaLink(p, $("#qvNote").value); };
+      $("#qvModal").classList.add("open");
+      $("#qvClose").focus();
+    }
+    $("#qvClose").onclick = () => $("#qvModal").classList.remove("open");
+    $("#qvModal").onclick = e => { if (e.target.id === "qvModal") $("#qvClose").click(); };
+    $("#qvAdd").onclick = () => {
+      if (!qvProductId) return;
+      const note = $("#qvNote").value.trim();
+      addToCart(qvProductId);
+      if (note && !$("#nm").value.trim()) { $("#nm").value = note; syncCart(); }
+      $("#qvModal").classList.remove("open");
+    };
+
+    // Cart & WhatsApp Message
+    function addToCart(id, qty = 1) {
+      cart[id] = (cart[id] || 0) + qty;
+      syncCart(); playTone(580, 0.08);
+      toast("Added to your bag");
+    }
+    const cartTotal = () => Object.entries(cart).reduce((s, [id, q]) => {
+      const p = PRODUCTS.find(x => x.id == id); return s + (p ? p.price * q : 0);
+    }, 0);
+    const cartCount = () => Object.values(cart).reduce((a, b) => a + b, 0);
+
+    function buildOrderText() {
+      let t = `Hi ${STORE}! 🎁 I'd like to order:\n`;
+      Object.entries(cart).forEach(([id, q]) => {
+        const p = PRODUCTS.find(x => x.id == id);
+        if (p) t += `• ${q} x ${p.name} (${rs(p.price * q)})\n`;
+      });
+      t += `Total: ${rs(cartTotal())}\n`;
+      t += `Gift wrap: ${wrapColor}\n`;
+      if ($("#nm").value.trim()) t += `Name on gift: ${$("#nm").value.trim()}\n`;
+      if ($("#msg").value.trim()) t += `Card message: ${$("#msg").value.trim()}\n`;
+      if ($("#dt").value) t += `Delivery date: ${$("#dt").value}\n`;
+      if ($("#sur").checked) t += `Surprise delivery: Yes\n`;
+      if ($("#cp").value.trim()) t += `Treat code: ${$("#cp").value.trim()}\n`;
+      t += `\nPlease confirm availability and payment details. Thank you!`;
+      return t;
+    }
+
+    function syncCart() {
+      lsSet("d2d_cart", cart);
+      lsSet("d2d_coupon", activeCoupon);
+      const n = cartCount(), tot = cartTotal();
+      $("#headerBagCount").textContent = n;
+      $("#bar").style.display = n ? "flex" : "none";
+      $("#barTxt").textContent = `${n} gift${n > 1 ? "s" : ""} · ${rs(tot)}`;
+
+      $("#lines").innerHTML = Object.entries(cart).map(([id, q]) => {
+        const p = PRODUCTS.find(x => x.id == id); if (!p) return "";
+        return `<div class="cart-row">
+      <div><strong>${p.name}</strong><br><span class="small" style="color:var(--mute)">${rs(p.price)}</span></div>
+      <div class="qty">
+        <button type="button" data-m="${id}" aria-label="Decrease quantity">−</button>
+        <span>${q}</span>
+        <button type="button" data-p="${id}" aria-label="Increase quantity">+</button>
+      </div>
+    </div>`;
+      }).join("") || `<p class="small" style="color:var(--mute);padding:12px 0">Your bag is waiting for a thoughtful gift.</p>`;
+
+      const cpCode = ($("#cp").value || activeCoupon || "").trim().toUpperCase();
+      const cpObj = COUPONS[cpCode];
+      if (cpCode && cpObj) {
+        $("#couponApplied").hidden = false;
+        $("#couponAppliedTxt").textContent = `${cpCode} · ${cpObj.label}`;
+      } else {
+        $("#couponApplied").hidden = true;
+      }
+
+      const discount = cpObj && cpObj.rate ? Math.round(tot * cpObj.rate) : 0;
+      $("#tot").textContent = discount ? `Total: ${rs(tot - discount)} (save ${rs(discount)})` : `Total: ${rs(tot)}`;
+
+      $("#cardPreviewMsg").textContent = $("#msg").value.trim() || "Your heartfelt note appears here…";
+      $("#cardPreviewName").textContent = $("#nm").value.trim() ? `For ${$("#nm").value.trim()}` : "";
+
+      const txt = buildOrderText();
+      $("#send").href = `https://wa.me/${WA}?text=${encodeURIComponent(txt)}`;
+      $("#footerWa").href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi ${STORE}! I'd like help choosing a gift.`)}`;
+    }
+
+    $("#lines").onclick = e => {
+      const m = e.target.dataset.m, p = e.target.dataset.p;
+      if (p) cart[p]++;
+      if (m && --cart[m] <= 0) delete cart[m];
+      syncCart();
+    };
+    const openDrawer = () => {
+      $("#drawer").classList.add("open");
+      $("#dt").min = new Date().toISOString().split("T")[0];
+      $("#close").focus();
+    };
+    $("#open").onclick = openDrawer;
+    $("#headerBagBtn").onclick = openDrawer;
+    $("#close").onclick = () => $("#drawer").classList.remove("open");
+    $("#drawer").onclick = e => { if (e.target.id === "drawer") $("#close").click(); };
+    ["nm", "msg", "dt", "sur"].forEach(id => $("#" + id).addEventListener("input", syncCart));
+
+    $("#wrapSwatches").onclick = e => {
+      const b = e.target.closest(".swatch"); if (!b) return;
+      wrapColor = b.dataset.wrap;
+      $$("#wrapSwatches .swatch").forEach(s => s.setAttribute("aria-pressed", String(s === b)));
+      syncCart();
+    };
+
+    function applyCouponCode(code) {
+      const c = String(code || "").trim().toUpperCase();
+      if (!c) return;
+      if (!COUPONS[c]) { toast("Code not recognised. Check spelling or play a game!"); return; }
+      activeCoupon = c; $("#cp").value = c; syncCart();
+      toast(`Applied ${c}: ${COUPONS[c].label}`);
+    }
+    $("#applyCp").onclick = () => applyCouponCode($("#cp").value);
+    $("#removeCp").onclick = () => { activeCoupon = ""; $("#cp").value = ""; syncCart(); };
+    $("#copyOrder").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(buildOrderText());
+        toast("Order text copied! Paste in WhatsApp.");
+      } catch { toast("Please copy from the WhatsApp button."); }
+    };
+
+    // Treats Wallet
+    function addTreat(code) {
+      if (!code || !COUPONS[code]) return;
+      if (!wallet.includes(code)) { wallet.push(code); lsSet("d2d_wallet", wallet); }
+      renderWallet();
+    }
+    function renderWallet() {
+      const el = $("#walletChips");
+      if (!wallet.length) {
+        el.innerHTML = `<span class="small" style="color:#CBBBC5">Play any game below to collect a treat code.</span>`;
+        return;
+      }
+      el.innerHTML = wallet.map(c => `<span class="treat-pill"><strong>${c}</strong> (${COUPONS[c]?.label || "Treat"}) <button type="button" data-use="${c}">Apply</button></span>`).join("");
+    }
+    $("#walletChips").onclick = e => {
+      const u = e.target.dataset.use;
+      if (u) { applyCouponCode(u); openDrawer(); }
+    };
+
+    // Play Hub & Games
+    let activeGame = "quiz";
+    $$(".hub-tile").forEach(btn => {
+      btn.onclick = () => {
+        activeGame = btn.dataset.game;
+        $$(".hub-tile").forEach(b => b.setAttribute("aria-selected", String(b === btn)));
+        renderGame();
+      };
+    });
+    $$("[data-jump]").forEach(a => a.onclick = () => {
+      const g = a.dataset.jump;
+      const tile = $(`.hub-tile[data-game="${g}"]`);
+      if (tile) tile.click();
+    });
+
+    function renderGame() {
+      const stage = $("#gameStage");
+      const head = (title) => `<div class="stage-head"><h3>${title}</h3><button class="sound-toggle" id="sndBtn" type="button">Sound: ${soundOn ? "On" : "Off"}</button></div>`;
+      if (activeGame === "quiz") renderQuiz(stage, head);
+      else if (activeGame === "scratch") renderScratch(stage, head);
+      else if (activeGame === "wheel") renderWheel(stage, head);
+      else if (activeGame === "hamper") renderHamper(stage, head);
+      else if (activeGame === "memory") renderMemory(stage, head);
+      const sb = $("#sndBtn");
+      if (sb) sb.onclick = () => { soundOn = !soundOn; sb.textContent = `Sound: ${soundOn ? "On" : "Off"}`; playTone(600, 0.06); };
+    }
+
+    // Game 2: 5-Question Gift Concierge
+    const QUIZ_Q = [
+      { k: "who", q: "Who is this gift for?", o: [["My Partner", "partner"], ["A Close Friend", "friend"], ["Family", "family"], ["A Child", "kid"]] },
+      { k: "occ", q: "What is the occasion?", o: [["Birthday", "Birthday"], ["Anniversary", "Anniversary"], ["Couple Moment", "Couple"], ["Just Because", "All"]] },
+      { k: "bud", q: "What is your ideal budget?", o: [["Under ₹350", 350], ["₹350 – ₹600", 600], ["Above ₹600", 9999]] },
+      { k: "vibe", q: "What mood should the gift carry?", o: [["Romantic", "romantic"], ["Sweet & Cute", "cute"], ["Thoughtful & Useful", "useful"]] },
+      { k: "urg", q: "How soon do you need delivery?", o: [["Within 2 days", "fast"], ["3–5 days", "normal"], ["Planning ahead", "later"]] }
+    ];
+    let qi = 0, qAns = {};
+    function renderQuiz(stage, head) {
+      if (qi < QUIZ_Q.length) {
+        const q = QUIZ_Q[qi], pct = ((qi + 1) / QUIZ_Q.length) * 100;
+        stage.innerHTML = `${head("Gift Concierge")}
+      <div class="quiz-progress"><div class="quiz-progress-bar" style="width:${pct}%"></div></div>
+      <div class="quiz-step">
+        <p class="small" style="color:var(--gold-light);margin-bottom:6px">Question ${qi + 1} of ${QUIZ_Q.length}</p>
+        <p class="quiz-q">${q.q}</p>
+        <div class="quiz-opts">${q.o.map(o => `<button class="quiz-opt" type="button" data-qv="${o[1]}">${o[0]}</button>`).join("")}</div>
+      </div>`;
+        $$(".quiz-opt").forEach(b => b.onclick = () => {
+          qAns[q.k] = q.k === "bud" ? +b.dataset.qv : b.dataset.qv;
+          qi++; playTone(520 + qi * 40, 0.06); renderQuiz(stage, head);
+        });
+      } else {
+        const scored = PRODUCTS.map(p => {
+          let s = 0;
+          if (p.who.includes(qAns.who)) s += 3;
+          if (qAns.occ === "All" || p.categories.includes(qAns.occ)) s += 2;
+          if (p.vibe === qAns.vibe) s += 2;
+          if ((qAns.bud === 350 && p.price <= 350) || (qAns.bud === 600 && p.price > 300 && p.price <= 600) || (qAns.bud === 9999 && p.price > 500)) s += 2;
+          return { p, s };
+        }).sort((a, b) => b.s - a.s).slice(0, 3);
+
+        stage.innerHTML = `${head("Your Curated Matches")}
+      <p class="small" style="color:#D4C5CE">Handpicked for ${qAns.who}${qAns.urg === "fast" ? " · Ready-to-wrap picks prioritised" : ""}.</p>
+      <div class="quiz-picks">${scored.map((o, i) => `
+        <div class="quiz-pick">
+          <span class="badge">${i === 0 ? "Top Pick" : "Alternative"} · ${rs(o.p.price)}</span>
+          <h4>${o.p.name}</h4>
+          <p>Why we chose this: Matches your ${qAns.vibe} mood${o.p.categories.includes(qAns.occ) ? " and " + qAns.occ + " occasion" : ""}.</p>
+          <button class="btn btn-primary btn-sm" type="button" data-qadd="${o.p.id}">Add to bag</button>
+        </div>`).join("")}
+      </div>
+      <div style="margin-top:18px;text-align:center"><button class="btn btn-outline btn-sm" id="qRestart" style="color:var(--ivory)" type="button">Retake concierge quiz</button></div>`;
+        $$("[data-qadd]").forEach(b => b.onclick = () => addToCart(+b.dataset.qadd));
+        $("#qRestart").onclick = () => { qi = 0; qAns = {}; renderQuiz(stage, head); };
+      }
+    }
+
+    // Game 3: Gold Foil Scratch Card (1 play/day)
+    function renderScratch(stage, head) {
+      const today = new Date().toISOString().slice(0, 10);
+      const saved = lsGet("d2d_scratch", null);
+      const pool = [["5% Off Your Order", "DAYGIFT5"], ["Free Greeting Card", "FREECARD"], ["Free Luxury Wrap", "FREEWRAP"]];
+      const won = saved && saved.date === today ? saved.prize : pool[Math.floor(Math.random() * pool.length)];
+      const already = saved && saved.date === today;
+
+      stage.innerHTML = `${head("Gold Foil Scratch Card")}
+    <p class="small" style="text-align:center;color:#D4C5CE">${already ? "You’ve already unwrapped today’s treat. Come back tomorrow for another!" : "Rub the gold foil below to reveal your daily treat."}</p>
+    <div class="scratch-box">
+      <div class="scratch-prize"><strong>${won[0]}</strong><span>Code: ${won[1]}</span></div>
+      ${already ? "" : `<canvas id="scCanvas" aria-label="Scratch off gold foil"></canvas>`}
+    </div>
+    <div style="text-align:center">
+      <button class="btn btn-primary btn-sm" id="scApply" ${already ? "" : "hidden"} type="button">Apply ${won[1]} to bag</button>
+    </div>`;
+
+      $("#scApply").onclick = () => { addTreat(won[1]); applyCouponCode(won[1]); openDrawer(); };
+      if (already) return;
+
+      const cv = $("#scCanvas"), cx = cv.getContext("2d");
+      const r = cv.getBoundingClientRect(); cv.width = r.width || 320; cv.height = r.height || 140;
+      const g = cx.createLinearGradient(0, 0, cv.width, cv.height);
+      g.addColorStop(0, "#E3CBA0"); g.addColorStop(0.5, "#B8935A"); g.addColorStop(1, "#D7B983");
+      cx.fillStyle = g; cx.fillRect(0, 0, cv.width, cv.height);
+      cx.fillStyle = "#2E2230"; cx.font = "500 15px Jost, sans-serif"; cx.textAlign = "center";
+      cx.fillText("SCRATCH GOLD FOIL", cv.width / 2, cv.height / 2 + 5);
+
+      let down = false, done = false;
+      const scratchAt = e => {
+        if (!down || done) return;
+        const rect = cv.getBoundingClientRect();
+        cx.globalCompositeOperation = "destination-out";
+        cx.beginPath(); cx.arc(e.clientX - rect.left, e.clientY - rect.top, 20, 0, Math.PI * 2); cx.fill();
+      };
+      const check = () => {
+        if (done) return;
+        const d = cx.getImageData(0, 0, cv.width, cv.height).data; let cleared = 0;
+        for (let i = 3; i < d.length; i += 16) if (d[i] === 0) cleared++;
+        if (cleared / (d.length / 16) > 0.42) {
+          done = true; cv.style.display = "none"; $("#scApply").hidden = false;
+          lsSet("d2d_scratch", { date: today, prize: won });
+          addTreat(won[1]); launchConfetti(); playTone(720, 0.16);
+        }
+      };
+      cv.onpointerdown = e => { down = true; cv.setPointerCapture(e.pointerId); scratchAt(e); };
+      cv.onpointermove = scratchAt;
+      cv.onpointerup = () => { down = false; check(); };
+    }
+
+    // Game 4: Weighted Luxury Spin the Wheel
+    let wheelAngle = 0, spinning = false;
+    function renderWheel(stage, head) {
+      stage.innerHTML = `${head("Fortune Wheel")}
+    <p class="small" style="text-align:center;color:#D4C5CE">Spin for an instant boutique treat.</p>
+    <div class="wheel-wrap">
+      <div class="wheel-pointer" id="wPtr"></div>
+      <canvas id="wheelCanvas" width="270" height="270" aria-label="Prize wheel"></canvas>
+    </div>
+    <div style="text-align:center;margin-top:16px">
+      <button class="btn btn-primary" id="spinBtn" type="button">Spin the wheel</button>
+      <p class="small" id="wheelRes" style="margin-top:12px;color:var(--gold-light)"></p>
+    </div>`;
+      const cv = $("#wheelCanvas"), cx = cv.getContext("2d"), n = WHEEL_PRIZES.length, arc = (Math.PI * 2) / n;
+      function draw(ang) {
+        cx.clearRect(0, 0, 270, 270);
+        WHEEL_PRIZES.forEach((p, i) => {
+          const a0 = ang + i * arc;
+          cx.beginPath(); cx.moveTo(135, 135); cx.arc(135, 135, 132, a0, a0 + arc); cx.closePath();
+          cx.fillStyle = p.color; cx.fill(); cx.strokeStyle = "#B8935A"; cx.lineWidth = 1.5; cx.stroke();
+          cx.save(); cx.translate(135, 135); cx.rotate(a0 + arc / 2);
+          cx.fillStyle = "#2E2230"; cx.font = "500 12px Jost, sans-serif"; cx.textAlign = "right";
+          cx.fillText(p.label, 116, 4); cx.restore();
+        });
+      }
+      draw(wheelAngle);
+
+      $("#spinBtn").onclick = () => {
+        if (spinning) return;
+        spinning = true; $("#wheelRes").textContent = "";
+        const totalW = WHEEL_PRIZES.reduce((s, p) => s + p.weight, 0);
+        let r = Math.random() * totalW, pickIdx = 0;
+        for (let i = 0; i < n; i++) { r -= WHEEL_PRIZES[i].weight; if (r <= 0) { pickIdx = i; break; } }
+        const targetSectorCenter = (3 * Math.PI / 2) - (pickIdx * arc + arc / 2);
+        const start = wheelAngle, end = targetSectorCenter + Math.PI * 2 * 6 + (Math.ceil(start / (Math.PI * 2)) * Math.PI * 2);
+        const dur = 3200, t0 = performance.now();
+        let lastSlice = -1;
+        function anim(now) {
+          const t = Math.min((now - t0) / dur, 1);
+          const ease = 1 - Math.pow(1 - t, 3);
+          wheelAngle = start + (end - start) * ease;
+          draw(wheelAngle);
+          const curSlice = Math.floor(((wheelAngle % (Math.PI * 2)) + Math.PI * 2) / arc);
+          if (curSlice !== lastSlice) {
+            lastSlice = curSlice; playTone(440, 0.03);
+            $("#wPtr").classList.add("tick"); setTimeout(() => $("#wPtr").classList.remove("tick"), 60);
+          }
+          if (t < 1) requestAnimationFrame(anim);
+          else {
+            spinning = false;
+            const prize = WHEEL_PRIZES[pickIdx];
+            if (prize.code) {
+              addTreat(prize.code); launchConfetti(); playTone(740, 0.16);
+              $("#wheelRes").innerHTML = `You won <strong>${prize.label}</strong>! Code <strong>${prize.code}</strong> added to Your Treats Wallet.`;
+            } else {
+              $("#wheelRes").textContent = "Almost! Give it another spin.";
+            }
+          }
+        }
+        requestAnimationFrame(anim);
+      };
+    }
+
+    // Game 5: Build a Hamper
+    let hamperIds = [];
+    function renderHamper(stage, head) {
+      const shelf = PRODUCTS.slice(0, 6);
+      const drawBasket = () => {
+        const tot = hamperIds.reduce((s, id) => s + (PRODUCTS.find(p => p.id === id)?.price || 0), 0);
+        const bonus = hamperIds.length >= 3;
+        $("#hBasket").innerHTML = `
+      <strong style="color:var(--gold-light)">Your Custom Hamper (${hamperIds.length}/3+ items)</strong>
+      <div class="hamper-list">${hamperIds.length ? hamperIds.map((id, idx) => {
+          const p = PRODUCTS.find(x => x.id === id);
+          return `<div class="hamper-row"><span>${p.name} · ${rs(p.price)}</span><button type="button" data-hrem="${idx}" style="color:var(--gold-light)">×</button></div>`;
+        }).join("") : `<p class="small" style="color:#CBBBC5;margin:14px 0">Drag or tap 3 gifts to unlock complimentary luxury wrap.</p>`}</div>
+      <p class="small" style="color:${bonus ? "#E3CBA0" : "#CBBBC5"}">${bonus ? "✓ Free luxury wrap unlocked (Code: HAMPERWRAP)" : "Add " + (3 - hamperIds.length) + " more to unlock free wrap"}</p>
+      <p style="margin:10px 0"><strong>Hamper Total: ${rs(tot)}</strong></p>
+      <button class="btn btn-primary btn-sm" id="hAddAll" ${hamperIds.length ? "" : "disabled"} type="button">Add hamper to bag</button>`;
+        $$("[data-hrem]").forEach(b => b.onclick = () => { hamperIds.splice(+b.dataset.hrem, 1); drawBasket(); });
+        $("#hAddAll").onclick = () => {
+          hamperIds.forEach(id => cart[id] = (cart[id] || 0) + 1);
+          if (bonus) { addTreat("HAMPERWRAP"); applyCouponCode("HAMPERWRAP"); }
+          syncCart(); launchConfetti(); toast("Custom hamper added to your bag!");
+        };
+      };
+
+      stage.innerHTML = `${head("Build a Hamper")}
+    <div class="hamper-layout">
+      <div class="hamper-shelf">${shelf.map(p => `
+        <div class="hamper-item" draggable="true" data-hid="${p.id}" tabindex="0" role="button" aria-label="Add ${p.name} to hamper">
+          <strong>${p.name}</strong><span>${rs(p.price)}</span>
+        </div>`).join("")}
+      </div>
+      <div class="hamper-basket" id="hBasket"></div>
+    </div>`;
+      drawBasket();
+      const basket = $("#hBasket");
+      $$(".hamper-item").forEach(el => {
+        el.onclick = () => { hamperIds.push(+el.dataset.hid); playTone(540, 0.06); drawBasket(); };
+        el.ondragstart = e => e.dataTransfer.setData("text/plain", el.dataset.hid);
+      });
+      basket.ondragover = e => { e.preventDefault(); basket.classList.add("over"); };
+      basket.ondragleave = () => basket.classList.remove("over");
+      basket.ondrop = e => { e.preventDefault(); basket.classList.remove("over"); const id = +e.dataTransfer.getData("text/plain"); if (id) { hamperIds.push(id); drawBasket(); } };
+    }
+
+    // Game 6: Memory Match (6 pairs)
+    function renderMemory(stage, head) {
+      const icons = [
+        `<svg viewBox="0 0 24 24"><path d="M20 12v8H4v-8M2 7h20v5H2zM12 22V7"/></svg>`,
+        `<svg viewBox="0 0 24 24"><path d="M12 21s-7-4.35-9.5-8.5C.5 9 2.5 5 6.5 5c2.2 0 3.9 1.2 5.5 3 1.6-1.8 3.3-3 5.5-3 4 0 6 4 4 7.5C19 16.65 12 21 12 21z"/></svg>`,
+        `<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 5v14M5 12h14"/></svg>`,
+        `<svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z"/></svg>`,
+        `<svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M8 6V4h8v2"/></svg>`,
+        `<svg viewBox="0 0 24 24"><path d="M12 3c2 3 4 5 4 8a4 4 0 1 1-8 0c0-3 2-5 4-8z"/></svg>`
+      ];
+      const deck = [...icons.map((svg, i) => ({ i, svg })), ...icons.map((svg, i) => ({ i, svg }))].sort(() => Math.random() - 0.5);
+      let open = [], matched = 0, moves = 0, secs = 0, timer = null, lock = false;
+
+      stage.innerHTML = `${head("Memory Match")}
+    <div class="memory-meta"><span id="mMoves">Moves: 0</span><span id="mTime">Time: 0s</span></div>
+    <div class="memory-grid">${deck.map((c, idx) => `
+      <button class="mem-card" type="button" data-idx="${idx}" aria-label="Memory card ${idx + 1}">
+        <div class="mem-inner"><div class="mem-face mem-back">D</div><div class="mem-face mem-front">${c.svg}</div></div>
+      </button>`).join("")}
+    </div>
+    <p class="small" id="mMsg" style="text-align:center;margin-top:16px;color:var(--gold-light)"></p>`;
+
+      const cards = $$(".mem-card");
+      cards.forEach(c => c.onclick = () => {
+        if (lock || c.classList.contains("flipped") || c.classList.contains("matched")) return;
+        if (!timer) timer = setInterval(() => { if (activeGame !== "memory") { clearInterval(timer); return; } $("#mTime").textContent = `Time: ${++secs}s`; }, 1000);
+        c.classList.add("flipped"); open.push(c); playTone(500, 0.04);
+        if (open.length === 2) {
+          moves++; $("#mMoves").textContent = `Moves: ${moves}`;
+          const [a, b] = open;
+          if (deck[a.dataset.idx].i === deck[b.dataset.idx].i) {
+            a.classList.add("matched"); b.classList.add("matched"); open = []; matched++;
+            if (matched === 6) {
+              clearInterval(timer); addTreat("MEMORY10"); launchConfetti(); playTone(760, 0.18);
+              $("#mMsg").innerHTML = `Completed in ${moves} moves! Code <strong>MEMORY10</strong> added to Your Treats Wallet.`;
+            }
+          } else {
+            lock = true; setTimeout(() => { a.classList.remove("flipped"); b.classList.remove("flipped"); open = []; lock = false; }, 650);
+          }
+        }
+      });
+    }
+
+    // Social Proof: Testimonials & Instagram Grid
+    let qIdx = 0;
+    function drawQuote() {
+      const t = TESTIMONIALS[qIdx];
+      $("#quoteText").textContent = `“${t.quote}”`;
+      $("#quoteAuthor").textContent = t.author;
+      $("#quoteIdx").textContent = `${qIdx + 1} / ${TESTIMONIALS.length}`;
+    }
+    $("#prevQuote").onclick = () => { qIdx = (qIdx - 1 + TESTIMONIALS.length) % TESTIMONIALS.length; drawQuote(); };
+    $("#nextQuote").onclick = () => { qIdx = (qIdx + 1) % TESTIMONIALS.length; drawQuote(); };
+
+    $("#igGrid").innerHTML = IG_POSTS.map(p => `
+  <a class="ig-tile" href="https://instagram.com/day_to_daygifts" target="_blank" rel="noopener" aria-label="${p.caption} on Instagram">
+    ${productMediaHTML(p.img, p.caption)}
+    <div class="ig-overlay"><span>${p.caption}</span></div>
+  </a>`).join("");
+
+    // Escape key closes modals/drawers
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") { $("#qvModal").classList.remove("open"); $("#drawer").classList.remove("open"); }
+    });
+
+    $("#yr").textContent = new Date().getFullYear();
+    initCountdown();
+    drawChips();
+    drawGrid();
+    renderWallet();
+    renderGame();
+    drawQuote();
+    syncCart();
+  </script>
+</body>
+
+</html>
